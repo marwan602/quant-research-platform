@@ -1,5 +1,5 @@
 {
-  "as_of_date": "2026-12-03",
+  "as_of_date": "2026-12-04",
   "strategy": "Top Decile Long-Only",
   "holdings_count": 49,
   "holdings": [
@@ -12,11 +12,7 @@
       "weight": 0.02041
     },
     {
-      "ticker": "ORCL",
-      "weight": 0.02041
-    },
-    {
-      "ticker": "FICO",
+      "ticker": "CIEN",
       "weight": 0.02041
     },
     {
@@ -24,23 +20,7 @@
       "weight": 0.02041
     },
     {
-      "ticker": "MPC",
-      "weight": 0.02041
-    },
-    {
-      "ticker": "NTAP",
-      "weight": 0.02041
-    },
-    {
-      "ticker": "NOW",
-      "weight": 0.02041
-    },
-    {
-      "ticker": "IP",
-      "weight": 0.02041
-    },
-    {
-      "ticker": "CRM",
+      "ticker": "STX",
       "weight": 0.02041
     },
     {
@@ -48,23 +28,23 @@
       "weight": 0.02041
     },
     {
-      "ticker": "SWKS",
+      "ticker": "FLEX",
       "weight": 0.02041
     },
     {
-      "ticker": "MRNA",
+      "ticker": "COHR",
       "weight": 0.02041
     },
     {
-      "ticker": "AXON",
+      "ticker": "VRT",
       "weight": 0.02041
     },
     {
-      "ticker": "CDNS",
+      "ticker": "ORCL",
       "weight": 0.02041
     },
     {
-      "ticker": "ON",
+      "ticker": "TER",
       "weight": 0.02041
     },
     {
@@ -72,7 +52,11 @@
       "weight": 0.02041
     },
     {
-      "ticker": "ADBE",
+      "ticker": "ON",
+      "weight": 0.02041
+    },
+    {
+      "ticker": "MU",
       "weight": 0.02041
     },
     {
@@ -80,99 +64,19 @@
       "weight": 0.02041
     },
     {
-      "ticker": "HOOD",
+      "ticker": "FICO",
       "weight": 0.02041
     },
     {
-      "ticker": "LYB",
+      "ticker": "LITE",
       "weight": 0.02041
     },
     {
-      "ticker": "PLTR",
+      "ticker": "AMD",
       "weight": 0.02041
     },
     {
-      "ticker": "FSLR",
-      "weight": 0.02041
-    },
-    {
-      "ticker": "GEV",
-      "weight": 0.02041
-    },
-    {
-      "ticker": "CVNA",
-      "weight": 0.02041
-    },
-    {
-      "ticker": "SNPS",
-      "weight": 0.02041
-    },
-    {
-      "ticker": "VLO",
-      "weight": 0.02041
-    },
-    {
-      "ticker": "FIS",
-      "weight": 0.02041
-    },
-    {
-      "ticker": "ECHO",
-      "weight": 0.02041
-    },
-    {
-      "ticker": "DOW",
-      "weight": 0.02041
-    },
-    {
-      "ticker": "PODD",
-      "weight": 0.02041
-    },
-    {
-      "ticker": "WDAY",
-      "weight": 0.02041
-    },
-    {
-      "ticker": "CSGP",
-      "weight": 0.02041
-    },
-    {
-      "ticker": "Q",
-      "weight": 0.02041
-    },
-    {
-      "ticker": "IT",
-      "weight": 0.02041
-    },
-    {
-      "ticker": "MPWR",
-      "weight": 0.02041
-    },
-    {
-      "ticker": "ZBRA",
-      "weight": 0.02041
-    },
-    {
-      "ticker": "APA",
-      "weight": 0.02041
-    },
-    {
-      "ticker": "KEYS",
-      "weight": 0.02041
-    },
-    {
-      "ticker": "APH",
-      "weight": 0.02041
-    },
-    {
-      "ticker": "DASH",
-      "weight": 0.02041
-    },
-    {
-      "ticker": "RDDT",
-      "weight": 0.02041
-    },
-    {
-      "ticker": "FLEX",
+      "ticker": "NOW",
       "weight": 0.02041
     },
     {
@@ -180,7 +84,71 @@
       "weight": 0.02041
     },
     {
-      "ticker": "EXPE",
+      "ticker": "HOOD",
+      "weight": 0.02041
+    },
+    {
+      "ticker": "CRM",
+      "weight": 0.02041
+    },
+    {
+      "ticker": "GEV",
+      "weight": 0.02041
+    },
+    {
+      "ticker": "INTC",
+      "weight": 0.02041
+    },
+    {
+      "ticker": "NTAP",
+      "weight": 0.02041
+    },
+    {
+      "ticker": "MPWR",
+      "weight": 0.02041
+    },
+    {
+      "ticker": "FSLR",
+      "weight": 0.02041
+    },
+    {
+      "ticker": "HPE",
+      "weight": 0.02041
+    },
+    {
+      "ticker": "PLTR",
+      "weight": 0.02041
+    },
+    {
+      "ticker": "SWKS",
+      "weight": 0.02041
+    },
+    {
+      "ticker": "KLAC",
+      "weight": 0.02041
+    },
+    {
+      "ticker": "MRNA",
+      "weight": 0.02041
+    },
+    {
+      "ticker": "Q",
+      "weight": 0.02041
+    },
+    {
+      "ticker": "MRVL",
+      "weight": 0.02041
+    },
+    {
+      "ticker": "RDDT",
+      "weight": 0.02041
+    },
+    {
+      "ticker": "QCOM",
+      "weight": 0.02041
+    },
+    {
+      "ticker": "CDNS",
       "weight": 0.02041
     },
     {
@@ -188,118 +156,150 @@
       "weight": 0.02041
     },
     {
-      "ticker": "PSX",
+      "ticker": "DASH",
       "weight": 0.02041
     },
     {
-      "ticker": "BLDR",
+      "ticker": "CEG",
       "weight": 0.02041
     },
     {
-      "ticker": "VST",
+      "ticker": "MPC",
+      "weight": 0.02041
+    },
+    {
+      "ticker": "AXON",
+      "weight": 0.02041
+    },
+    {
+      "ticker": "ADBE",
+      "weight": 0.02041
+    },
+    {
+      "ticker": "KEYS",
+      "weight": 0.02041
+    },
+    {
+      "ticker": "MOS",
+      "weight": 0.02041
+    },
+    {
+      "ticker": "ECHO",
+      "weight": 0.02041
+    },
+    {
+      "ticker": "FIX",
+      "weight": 0.02041
+    },
+    {
+      "ticker": "JBL",
+      "weight": 0.02041
+    },
+    {
+      "ticker": "AVGO",
       "weight": 0.02041
     }
   ],
   "long_short_top": [
     "COIN",
     "NVDA",
-    "ORCL",
-    "FICO",
+    "CIEN",
     "WDC",
-    "MPC",
-    "NTAP",
-    "NOW",
-    "IP",
-    "CRM",
+    "STX",
     "LRCX",
-    "SWKS",
-    "MRNA",
-    "AXON",
-    "CDNS",
-    "ON",
-    "SMCI",
-    "ADBE",
-    "GLW",
-    "HOOD",
-    "LYB",
-    "PLTR",
-    "FSLR",
-    "GEV",
-    "CVNA",
-    "SNPS",
-    "VLO",
-    "FIS",
-    "ECHO",
-    "DOW",
-    "PODD",
-    "WDAY",
-    "CSGP",
-    "Q",
-    "IT",
-    "MPWR",
-    "ZBRA",
-    "APA",
-    "KEYS",
-    "APH",
-    "DASH",
-    "RDDT",
     "FLEX",
+    "COHR",
+    "VRT",
+    "ORCL",
+    "TER",
+    "SMCI",
+    "ON",
+    "MU",
+    "GLW",
+    "FICO",
+    "LITE",
+    "AMD",
+    "NOW",
     "AMAT",
-    "EXPE",
+    "HOOD",
+    "CRM",
+    "GEV",
+    "INTC",
+    "NTAP",
+    "MPWR",
+    "FSLR",
+    "HPE",
+    "PLTR",
+    "SWKS",
+    "KLAC",
+    "MRNA",
+    "Q",
+    "MRVL",
+    "RDDT",
+    "QCOM",
+    "CDNS",
     "MCHP",
-    "PSX",
-    "BLDR",
-    "VST"
+    "DASH",
+    "CEG",
+    "MPC",
+    "AXON",
+    "ADBE",
+    "KEYS",
+    "MOS",
+    "ECHO",
+    "FIX",
+    "JBL",
+    "AVGO"
   ],
   "long_short_bottom": [
+    "CPT",
     "DUK",
-    "O",
-    "OMC",
-    "PEG",
-    "PEP",
-    "CSX",
-    "CPAY",
-    "XEL",
-    "TSN",
-    "NOC",
-    "XYL",
-    "AEP",
-    "DGX",
-    "PNW",
-    "PTC",
-    "REG",
-    "PG",
-    "ADP",
-    "CMG",
-    "AAPL",
-    "KHC",
-    "HSY",
-    "FRT",
-    "HON",
-    "EVRG",
-    "SJM",
     "RSG",
     "RTX",
-    "SBUX",
-    "SPG",
-    "SO",
-    "LH",
+    "LNT",
+    "LOW",
+    "LUV",
+    "MA",
+    "DGX",
+    "EG",
+    "DIS",
+    "DRI",
+    "DTE",
+    "EIX",
+    "ED",
+    "MAS",
+    "REG",
+    "WM",
+    "GD",
     "ITW",
-    "CB",
-    "FTNT",
-    "TER",
-    "PWR",
-    "FIX",
-    "HRL",
+    "IR",
+    "ESS",
+    "ETR",
+    "EVRG",
+    "ES",
+    "EXR",
+    "FE",
+    "FRT",
+    "KIM",
+    "KO",
+    "L",
+    "LH",
+    "EXPD",
+    "BRK.B",
+    "SO",
+    "GILD",
+    "HD",
+    "ICE",
+    "HON",
+    "INVH",
+    "SJM",
+    "ADP",
+    "BDX",
+    "SPG",
+    "ATO",
     "DDOG",
-    "ANET",
-    "BF.B",
-    "AMD",
-    "LITE",
-    "MU",
-    "MRVL",
     "DELL",
-    "COHR",
+    "FTNT",
     "SNDK"
   ]
 }
