@@ -268399,6 +268399,4001 @@
           "target_resolution_date": "2026-12-14"
         }
       ]
+    },
+    "2026-12-08": {
+      "as_of_date": "2026-12-08",
+      "target_resolution_date": "2026-12-15",
+      "status": "pending",
+      "model": "AttentiveTransformer",
+      "total_predictions": 498,
+      "rank_ic": null,
+      "directional_accuracy": null,
+      "predictions": [
+        {
+          "rank": 1,
+          "ticker": "SNDK",
+          "pred_return_5d": 0.13973192870616913,
+          "pred_return_pct": 13.973,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 2,
+          "ticker": "NVDA",
+          "pred_return_5d": 0.1344926506280899,
+          "pred_return_pct": 13.449,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 3,
+          "ticker": "MU",
+          "pred_return_5d": 0.10905877500772476,
+          "pred_return_pct": 10.906,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 4,
+          "ticker": "SMCI",
+          "pred_return_5d": 0.10784342139959335,
+          "pred_return_pct": 10.784,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 5,
+          "ticker": "AMD",
+          "pred_return_5d": 0.08265130966901779,
+          "pred_return_pct": 8.265,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 6,
+          "ticker": "TER",
+          "pred_return_5d": 0.07933899015188217,
+          "pred_return_pct": 7.934,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 7,
+          "ticker": "LITE",
+          "pred_return_5d": 0.07004333287477493,
+          "pred_return_pct": 7.004,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 8,
+          "ticker": "COHR",
+          "pred_return_5d": 0.0682528018951416,
+          "pred_return_pct": 6.825,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 9,
+          "ticker": "CIEN",
+          "pred_return_5d": 0.06570186465978622,
+          "pred_return_pct": 6.57,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 10,
+          "ticker": "COIN",
+          "pred_return_5d": 0.06012094393372536,
+          "pred_return_pct": 6.012,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 11,
+          "ticker": "WDC",
+          "pred_return_5d": 0.05460206791758537,
+          "pred_return_pct": 5.46,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 12,
+          "ticker": "LRCX",
+          "pred_return_5d": 0.05007253214716911,
+          "pred_return_pct": 5.007,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 13,
+          "ticker": "STX",
+          "pred_return_5d": 0.04483043774962425,
+          "pred_return_pct": 4.483,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 14,
+          "ticker": "MRVL",
+          "pred_return_5d": 0.04454568773508072,
+          "pred_return_pct": 4.455,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 15,
+          "ticker": "ORCL",
+          "pred_return_5d": 0.03981991484761238,
+          "pred_return_pct": 3.982,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 16,
+          "ticker": "FLEX",
+          "pred_return_5d": 0.0395268015563488,
+          "pred_return_pct": 3.953,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 17,
+          "ticker": "INTC",
+          "pred_return_5d": 0.03936180844902992,
+          "pred_return_pct": 3.936,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 18,
+          "ticker": "ON",
+          "pred_return_5d": 0.03579622134566307,
+          "pred_return_pct": 3.58,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 19,
+          "ticker": "VRT",
+          "pred_return_5d": 0.034228984266519547,
+          "pred_return_pct": 3.423,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 20,
+          "ticker": "MCHP",
+          "pred_return_5d": 0.03271521255373955,
+          "pred_return_pct": 3.272,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 21,
+          "ticker": "GLW",
+          "pred_return_5d": 0.03191016614437103,
+          "pred_return_pct": 3.191,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 22,
+          "ticker": "FICO",
+          "pred_return_5d": 0.028179550543427467,
+          "pred_return_pct": 2.818,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 23,
+          "ticker": "DELL",
+          "pred_return_5d": 0.027694042772054672,
+          "pred_return_pct": 2.769,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 24,
+          "ticker": "MPWR",
+          "pred_return_5d": 0.02391834557056427,
+          "pred_return_pct": 2.392,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 25,
+          "ticker": "FSLR",
+          "pred_return_5d": 0.023639798164367676,
+          "pred_return_pct": 2.364,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 26,
+          "ticker": "KLAC",
+          "pred_return_5d": 0.021823525428771973,
+          "pred_return_pct": 2.182,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 27,
+          "ticker": "RDDT",
+          "pred_return_5d": 0.021641645580530167,
+          "pred_return_pct": 2.164,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 28,
+          "ticker": "CTVA",
+          "pred_return_5d": 0.020909592509269714,
+          "pred_return_pct": 2.091,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 29,
+          "ticker": "Q",
+          "pred_return_5d": 0.02022167667746544,
+          "pred_return_pct": 2.022,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 30,
+          "ticker": "AMAT",
+          "pred_return_5d": 0.019453372806310654,
+          "pred_return_pct": 1.945,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 31,
+          "ticker": "HPE",
+          "pred_return_5d": 0.019130665808916092,
+          "pred_return_pct": 1.913,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 32,
+          "ticker": "DDOG",
+          "pred_return_5d": 0.01889614947140217,
+          "pred_return_pct": 1.89,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 33,
+          "ticker": "HOOD",
+          "pred_return_5d": 0.018036961555480957,
+          "pred_return_pct": 1.804,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 34,
+          "ticker": "FIS",
+          "pred_return_5d": 0.017954494804143906,
+          "pred_return_pct": 1.795,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 35,
+          "ticker": "GEV",
+          "pred_return_5d": 0.0178578682243824,
+          "pred_return_pct": 1.786,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 36,
+          "ticker": "ANET",
+          "pred_return_5d": 0.0175723098218441,
+          "pred_return_pct": 1.757,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 37,
+          "ticker": "ALB",
+          "pred_return_5d": 0.017274705693125725,
+          "pred_return_pct": 1.727,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 38,
+          "ticker": "MPC",
+          "pred_return_5d": 0.017090346664190292,
+          "pred_return_pct": 1.709,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 39,
+          "ticker": "CEG",
+          "pred_return_5d": 0.016689231619238853,
+          "pred_return_pct": 1.669,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 40,
+          "ticker": "FIX",
+          "pred_return_5d": 0.016256604343652725,
+          "pred_return_pct": 1.626,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 41,
+          "ticker": "TPL",
+          "pred_return_5d": 0.015580439008772373,
+          "pred_return_pct": 1.558,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 42,
+          "ticker": "SWKS",
+          "pred_return_5d": 0.015511603094637394,
+          "pred_return_pct": 1.551,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 43,
+          "ticker": "NOW",
+          "pred_return_5d": 0.015187125653028488,
+          "pred_return_pct": 1.519,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 44,
+          "ticker": "JBL",
+          "pred_return_5d": 0.014490879140794277,
+          "pred_return_pct": 1.449,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 45,
+          "ticker": "MOS",
+          "pred_return_5d": 0.014462883584201336,
+          "pred_return_pct": 1.446,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 46,
+          "ticker": "ADI",
+          "pred_return_5d": 0.014456500299274921,
+          "pred_return_pct": 1.446,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 47,
+          "ticker": "VLO",
+          "pred_return_5d": 0.013828771188855171,
+          "pred_return_pct": 1.383,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 48,
+          "ticker": "CRM",
+          "pred_return_5d": 0.01373274065554142,
+          "pred_return_pct": 1.373,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 49,
+          "ticker": "CRWD",
+          "pred_return_5d": 0.013577054254710674,
+          "pred_return_pct": 1.358,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 50,
+          "ticker": "PLTR",
+          "pred_return_5d": 0.012852341867983341,
+          "pred_return_pct": 1.285,
+          "decile": 1,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 51,
+          "ticker": "APH",
+          "pred_return_5d": 0.012774812988936901,
+          "pred_return_pct": 1.277,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 52,
+          "ticker": "MRNA",
+          "pred_return_5d": 0.012662927620112896,
+          "pred_return_pct": 1.266,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 53,
+          "ticker": "KEYS",
+          "pred_return_5d": 0.012354849837720394,
+          "pred_return_pct": 1.235,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 54,
+          "ticker": "DOW",
+          "pred_return_5d": 0.011992964893579483,
+          "pred_return_pct": 1.199,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 55,
+          "ticker": "BLDR",
+          "pred_return_5d": 0.011766749434173107,
+          "pred_return_pct": 1.177,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 56,
+          "ticker": "PWR",
+          "pred_return_5d": 0.01143572386354208,
+          "pred_return_pct": 1.144,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 57,
+          "ticker": "UAL",
+          "pred_return_5d": 0.011389021761715412,
+          "pred_return_pct": 1.139,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 58,
+          "ticker": "EXPE",
+          "pred_return_5d": 0.011217269115149975,
+          "pred_return_pct": 1.122,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 59,
+          "ticker": "NTAP",
+          "pred_return_5d": 0.01115917693823576,
+          "pred_return_pct": 1.116,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 60,
+          "ticker": "AVGO",
+          "pred_return_5d": 0.011134372092783451,
+          "pred_return_pct": 1.113,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 61,
+          "ticker": "LYB",
+          "pred_return_5d": 0.010592236183583736,
+          "pred_return_pct": 1.059,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 62,
+          "ticker": "NXPI",
+          "pred_return_5d": 0.009794776327908039,
+          "pred_return_pct": 0.979,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 63,
+          "ticker": "CDNS",
+          "pred_return_5d": 0.009787596762180328,
+          "pred_return_pct": 0.979,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 64,
+          "ticker": "DECK",
+          "pred_return_5d": 0.009781578555703163,
+          "pred_return_pct": 0.978,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 65,
+          "ticker": "DASH",
+          "pred_return_5d": 0.009694968350231647,
+          "pred_return_pct": 0.969,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 66,
+          "ticker": "ECHO",
+          "pred_return_5d": 0.00950631219893694,
+          "pred_return_pct": 0.951,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 67,
+          "ticker": "SW",
+          "pred_return_5d": 0.009342658333480358,
+          "pred_return_pct": 0.934,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 68,
+          "ticker": "TXN",
+          "pred_return_5d": 0.009131343103945255,
+          "pred_return_pct": 0.913,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 69,
+          "ticker": "QCOM",
+          "pred_return_5d": 0.008766548708081245,
+          "pred_return_pct": 0.877,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 70,
+          "ticker": "PSX",
+          "pred_return_5d": 0.00867708120495081,
+          "pred_return_pct": 0.868,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 71,
+          "ticker": "SNPS",
+          "pred_return_5d": 0.008633504621684551,
+          "pred_return_pct": 0.863,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 72,
+          "ticker": "NEM",
+          "pred_return_5d": 0.008500187657773495,
+          "pred_return_pct": 0.85,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 73,
+          "ticker": "BKR",
+          "pred_return_5d": 0.008317666128277779,
+          "pred_return_pct": 0.832,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 74,
+          "ticker": "FCX",
+          "pred_return_5d": 0.008095079101622105,
+          "pred_return_pct": 0.81,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 75,
+          "ticker": "VST",
+          "pred_return_5d": 0.007871218025684357,
+          "pred_return_pct": 0.787,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 76,
+          "ticker": "ADBE",
+          "pred_return_5d": 0.00783517211675644,
+          "pred_return_pct": 0.784,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 77,
+          "ticker": "URI",
+          "pred_return_5d": 0.007624354213476181,
+          "pred_return_pct": 0.762,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 78,
+          "ticker": "CNC",
+          "pred_return_5d": 0.007534262724220753,
+          "pred_return_pct": 0.753,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 79,
+          "ticker": "CAT",
+          "pred_return_5d": 0.007521884981542826,
+          "pred_return_pct": 0.752,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 80,
+          "ticker": "CRL",
+          "pred_return_5d": 0.007420727983117104,
+          "pred_return_pct": 0.742,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 81,
+          "ticker": "NRG",
+          "pred_return_5d": 0.007134645711630583,
+          "pred_return_pct": 0.713,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 82,
+          "ticker": "ETN",
+          "pred_return_5d": 0.007122987415641546,
+          "pred_return_pct": 0.712,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 83,
+          "ticker": "VEEV",
+          "pred_return_5d": 0.007105168420821428,
+          "pred_return_pct": 0.711,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 84,
+          "ticker": "HPQ",
+          "pred_return_5d": 0.007061950396746397,
+          "pred_return_pct": 0.706,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 85,
+          "ticker": "ROST",
+          "pred_return_5d": 0.0069822631776332855,
+          "pred_return_pct": 0.698,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 86,
+          "ticker": "PANW",
+          "pred_return_5d": 0.006711581721901894,
+          "pred_return_pct": 0.671,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 87,
+          "ticker": "ZBRA",
+          "pred_return_5d": 0.006523911375552416,
+          "pred_return_pct": 0.652,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 88,
+          "ticker": "GNRC",
+          "pred_return_5d": 0.006309411022812128,
+          "pred_return_pct": 0.631,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 89,
+          "ticker": "DAL",
+          "pred_return_5d": 0.006182510871440172,
+          "pred_return_pct": 0.618,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 90,
+          "ticker": "DVN",
+          "pred_return_5d": 0.006109489127993584,
+          "pred_return_pct": 0.611,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 91,
+          "ticker": "WDAY",
+          "pred_return_5d": 0.00607950147241354,
+          "pred_return_pct": 0.608,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 92,
+          "ticker": "STLD",
+          "pred_return_5d": 0.005999370478093624,
+          "pred_return_pct": 0.6,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 93,
+          "ticker": "LEN",
+          "pred_return_5d": 0.0059767309576272964,
+          "pred_return_pct": 0.598,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 94,
+          "ticker": "IT",
+          "pred_return_5d": 0.005678354296833277,
+          "pred_return_pct": 0.568,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 95,
+          "ticker": "TSLA",
+          "pred_return_5d": 0.005673550069332123,
+          "pred_return_pct": 0.567,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 96,
+          "ticker": "CTSH",
+          "pred_return_5d": 0.005631232634186745,
+          "pred_return_pct": 0.563,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 97,
+          "ticker": "PODD",
+          "pred_return_5d": 0.005599227733910084,
+          "pred_return_pct": 0.56,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 98,
+          "ticker": "GDDY",
+          "pred_return_5d": 0.005587074905633926,
+          "pred_return_pct": 0.559,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 99,
+          "ticker": "RVTY",
+          "pred_return_5d": 0.005514840595424175,
+          "pred_return_pct": 0.551,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 100,
+          "ticker": "EXE",
+          "pred_return_5d": 0.005514294840395451,
+          "pred_return_pct": 0.551,
+          "decile": 2,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 101,
+          "ticker": "INTU",
+          "pred_return_5d": 0.005498558282852173,
+          "pred_return_pct": 0.55,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 102,
+          "ticker": "EQT",
+          "pred_return_5d": 0.005476119928061962,
+          "pred_return_pct": 0.548,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 103,
+          "ticker": "GS",
+          "pred_return_5d": 0.005455387756228447,
+          "pred_return_pct": 0.546,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 104,
+          "ticker": "LULU",
+          "pred_return_5d": 0.0052979025058448315,
+          "pred_return_pct": 0.53,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 105,
+          "ticker": "ELV",
+          "pred_return_5d": 0.0052952151745557785,
+          "pred_return_pct": 0.53,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 106,
+          "ticker": "FFIV",
+          "pred_return_5d": 0.005243073217570782,
+          "pred_return_pct": 0.524,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 107,
+          "ticker": "CVNA",
+          "pred_return_5d": 0.005193735472857952,
+          "pred_return_pct": 0.519,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 108,
+          "ticker": "SYF",
+          "pred_return_5d": 0.005185249261558056,
+          "pred_return_pct": 0.519,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 109,
+          "ticker": "CHTR",
+          "pred_return_5d": 0.0051843393594026566,
+          "pred_return_pct": 0.518,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 110,
+          "ticker": "APA",
+          "pred_return_5d": 0.005141707137227058,
+          "pred_return_pct": 0.514,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 111,
+          "ticker": "EME",
+          "pred_return_5d": 0.00513423141092062,
+          "pred_return_pct": 0.513,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 112,
+          "ticker": "XYZ",
+          "pred_return_5d": 0.005070327315479517,
+          "pred_return_pct": 0.507,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 113,
+          "ticker": "DE",
+          "pred_return_5d": 0.005060373805463314,
+          "pred_return_pct": 0.506,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 114,
+          "ticker": "BG",
+          "pred_return_5d": 0.00500144250690937,
+          "pred_return_pct": 0.5,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 115,
+          "ticker": "ADSK",
+          "pred_return_5d": 0.004993213806301355,
+          "pred_return_pct": 0.499,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 116,
+          "ticker": "CARR",
+          "pred_return_5d": 0.004913292825222015,
+          "pred_return_pct": 0.491,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 117,
+          "ticker": "KKR",
+          "pred_return_5d": 0.004764154087752104,
+          "pred_return_pct": 0.476,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 118,
+          "ticker": "FISV",
+          "pred_return_5d": 0.004741488955914974,
+          "pred_return_pct": 0.474,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 119,
+          "ticker": "AKAM",
+          "pred_return_5d": 0.004686555825173855,
+          "pred_return_pct": 0.469,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 120,
+          "ticker": "FDXF",
+          "pred_return_5d": 0.00465981662273407,
+          "pred_return_pct": 0.466,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 121,
+          "ticker": "SLB",
+          "pred_return_5d": 0.00464940071105957,
+          "pred_return_pct": 0.465,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 122,
+          "ticker": "APTV",
+          "pred_return_5d": 0.004553613252937794,
+          "pred_return_pct": 0.455,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 123,
+          "ticker": "EL",
+          "pred_return_5d": 0.004444918595254421,
+          "pred_return_pct": 0.444,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 124,
+          "ticker": "CF",
+          "pred_return_5d": 0.0044359490275382996,
+          "pred_return_pct": 0.444,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 125,
+          "ticker": "NFLX",
+          "pred_return_5d": 0.004398731514811516,
+          "pred_return_pct": 0.44,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 126,
+          "ticker": "HONA",
+          "pred_return_5d": 0.004388570785522461,
+          "pred_return_pct": 0.439,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 127,
+          "ticker": "COF",
+          "pred_return_5d": 0.004358630161732435,
+          "pred_return_pct": 0.436,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 128,
+          "ticker": "TEL",
+          "pred_return_5d": 0.004291117656975985,
+          "pred_return_pct": 0.429,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 129,
+          "ticker": "ARE",
+          "pred_return_5d": 0.004266519099473953,
+          "pred_return_pct": 0.427,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 130,
+          "ticker": "IFF",
+          "pred_return_5d": 0.004231405910104513,
+          "pred_return_pct": 0.423,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 131,
+          "ticker": "CRH",
+          "pred_return_5d": 0.004113454837352037,
+          "pred_return_pct": 0.411,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 132,
+          "ticker": "CI",
+          "pred_return_5d": 0.004025534261018038,
+          "pred_return_pct": 0.403,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 133,
+          "ticker": "NVR",
+          "pred_return_5d": 0.003975637257099152,
+          "pred_return_pct": 0.398,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 134,
+          "ticker": "HUM",
+          "pred_return_5d": 0.003972948063164949,
+          "pred_return_pct": 0.397,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 135,
+          "ticker": "INCY",
+          "pred_return_5d": 0.003916933201253414,
+          "pred_return_pct": 0.392,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 136,
+          "ticker": "TSCO",
+          "pred_return_5d": 0.003911114763468504,
+          "pred_return_pct": 0.391,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 137,
+          "ticker": "BKNG",
+          "pred_return_5d": 0.003802893217653036,
+          "pred_return_pct": 0.38,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 138,
+          "ticker": "EBAY",
+          "pred_return_5d": 0.0037999798078089952,
+          "pred_return_pct": 0.38,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 139,
+          "ticker": "DHI",
+          "pred_return_5d": 0.0037944677751511335,
+          "pred_return_pct": 0.379,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 140,
+          "ticker": "GIS",
+          "pred_return_5d": 0.003748643910512328,
+          "pred_return_pct": 0.375,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 141,
+          "ticker": "PHM",
+          "pred_return_5d": 0.0037431686650961637,
+          "pred_return_pct": 0.374,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 142,
+          "ticker": "IVZ",
+          "pred_return_5d": 0.0037352670915424824,
+          "pred_return_pct": 0.374,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 143,
+          "ticker": "DVA",
+          "pred_return_5d": 0.003717349609360099,
+          "pred_return_pct": 0.372,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 144,
+          "ticker": "MSFT",
+          "pred_return_5d": 0.003668488236144185,
+          "pred_return_pct": 0.367,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 145,
+          "ticker": "OXY",
+          "pred_return_5d": 0.003642024239525199,
+          "pred_return_pct": 0.364,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 146,
+          "ticker": "USB",
+          "pred_return_5d": 0.0036173686385154724,
+          "pred_return_pct": 0.362,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 147,
+          "ticker": "TTWO",
+          "pred_return_5d": 0.00358476466499269,
+          "pred_return_pct": 0.358,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 148,
+          "ticker": "FITB",
+          "pred_return_5d": 0.0035073403269052505,
+          "pred_return_pct": 0.351,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 149,
+          "ticker": "COP",
+          "pred_return_5d": 0.0034970026463270187,
+          "pred_return_pct": 0.35,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 150,
+          "ticker": "ISRG",
+          "pred_return_5d": 0.003483211388811469,
+          "pred_return_pct": 0.348,
+          "decile": 3,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 151,
+          "ticker": "ADM",
+          "pred_return_5d": 0.003459357423707843,
+          "pred_return_pct": 0.346,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 152,
+          "ticker": "JCI",
+          "pred_return_5d": 0.0034549396950751543,
+          "pred_return_pct": 0.345,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 153,
+          "ticker": "TTD",
+          "pred_return_5d": 0.0034441063180565834,
+          "pred_return_pct": 0.344,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 154,
+          "ticker": "UBER",
+          "pred_return_5d": 0.0034367914777249098,
+          "pred_return_pct": 0.344,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 155,
+          "ticker": "UNH",
+          "pred_return_5d": 0.003433787962421775,
+          "pred_return_pct": 0.343,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 156,
+          "ticker": "GM",
+          "pred_return_5d": 0.003409739350900054,
+          "pred_return_pct": 0.341,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 157,
+          "ticker": "TRMB",
+          "pred_return_5d": 0.0033921722788363695,
+          "pred_return_pct": 0.339,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 158,
+          "ticker": "TFC",
+          "pred_return_5d": 0.0033429379109293222,
+          "pred_return_pct": 0.334,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 159,
+          "ticker": "ACN",
+          "pred_return_5d": 0.00333691225387156,
+          "pred_return_pct": 0.334,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 160,
+          "ticker": "HAL",
+          "pred_return_5d": 0.0033327487763017416,
+          "pred_return_pct": 0.333,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 161,
+          "ticker": "ALGN",
+          "pred_return_5d": 0.003320730524137616,
+          "pred_return_pct": 0.332,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 162,
+          "ticker": "CSGP",
+          "pred_return_5d": 0.0032846471294760704,
+          "pred_return_pct": 0.328,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 163,
+          "ticker": "IBKR",
+          "pred_return_5d": 0.0032764605712145567,
+          "pred_return_pct": 0.328,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 164,
+          "ticker": "C",
+          "pred_return_5d": 0.0032665226608514786,
+          "pred_return_pct": 0.327,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 165,
+          "ticker": "JKHY",
+          "pred_return_5d": 0.003185046138241887,
+          "pred_return_pct": 0.319,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 166,
+          "ticker": "APP",
+          "pred_return_5d": 0.003181764390319586,
+          "pred_return_pct": 0.318,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 167,
+          "ticker": "TPR",
+          "pred_return_5d": 0.003178006736561656,
+          "pred_return_pct": 0.318,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 168,
+          "ticker": "EMR",
+          "pred_return_5d": 0.0031651051249355078,
+          "pred_return_pct": 0.317,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 169,
+          "ticker": "VMC",
+          "pred_return_5d": 0.0031308073084801435,
+          "pred_return_pct": 0.313,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 170,
+          "ticker": "KDP",
+          "pred_return_5d": 0.0030542449094355106,
+          "pred_return_pct": 0.305,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 171,
+          "ticker": "HBAN",
+          "pred_return_5d": 0.003036990761756897,
+          "pred_return_pct": 0.304,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 172,
+          "ticker": "IQV",
+          "pred_return_5d": 0.0030341530218720436,
+          "pred_return_pct": 0.303,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 173,
+          "ticker": "PM",
+          "pred_return_5d": 0.002988794120028615,
+          "pred_return_pct": 0.299,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 174,
+          "ticker": "WMB",
+          "pred_return_5d": 0.002986742416396737,
+          "pred_return_pct": 0.299,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 175,
+          "ticker": "ARES",
+          "pred_return_5d": 0.002977729309350252,
+          "pred_return_pct": 0.298,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 176,
+          "ticker": "BEN",
+          "pred_return_5d": 0.0029495679773390293,
+          "pred_return_pct": 0.295,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 177,
+          "ticker": "PH",
+          "pred_return_5d": 0.002943297615274787,
+          "pred_return_pct": 0.294,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 178,
+          "ticker": "FDS",
+          "pred_return_5d": 0.002930504037067294,
+          "pred_return_pct": 0.293,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 179,
+          "ticker": "WSM",
+          "pred_return_5d": 0.0029277175199240446,
+          "pred_return_pct": 0.293,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 180,
+          "ticker": "LDOS",
+          "pred_return_5d": 0.0029245230834931135,
+          "pred_return_pct": 0.292,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 181,
+          "ticker": "SWK",
+          "pred_return_5d": 0.002889493713155389,
+          "pred_return_pct": 0.289,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 182,
+          "ticker": "NKE",
+          "pred_return_5d": 0.002871748525649309,
+          "pred_return_pct": 0.287,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 183,
+          "ticker": "BA",
+          "pred_return_5d": 0.002858248772099614,
+          "pred_return_pct": 0.286,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 184,
+          "ticker": "TAP",
+          "pred_return_5d": 0.0028185006231069565,
+          "pred_return_pct": 0.282,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 185,
+          "ticker": "GPC",
+          "pred_return_5d": 0.0028171001467853785,
+          "pred_return_pct": 0.282,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 186,
+          "ticker": "UHS",
+          "pred_return_5d": 0.0027690031565725803,
+          "pred_return_pct": 0.277,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 187,
+          "ticker": "IRM",
+          "pred_return_5d": 0.002759815426543355,
+          "pred_return_pct": 0.276,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 188,
+          "ticker": "CMI",
+          "pred_return_5d": 0.002747107530012727,
+          "pred_return_pct": 0.275,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 189,
+          "ticker": "AZO",
+          "pred_return_5d": 0.0027371051255613565,
+          "pred_return_pct": 0.274,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 190,
+          "ticker": "PNC",
+          "pred_return_5d": 0.0027344112750142813,
+          "pred_return_pct": 0.273,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 191,
+          "ticker": "BSX",
+          "pred_return_5d": 0.0026879103388637304,
+          "pred_return_pct": 0.269,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 192,
+          "ticker": "BF.B",
+          "pred_return_5d": 0.0026714338455349207,
+          "pred_return_pct": 0.267,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 193,
+          "ticker": "CVS",
+          "pred_return_5d": 0.0026606733445078135,
+          "pred_return_pct": 0.266,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 194,
+          "ticker": "MTB",
+          "pred_return_5d": 0.002648040419444442,
+          "pred_return_pct": 0.265,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 195,
+          "ticker": "APO",
+          "pred_return_5d": 0.0026217191480100155,
+          "pred_return_pct": 0.262,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 196,
+          "ticker": "CSCO",
+          "pred_return_5d": 0.002568315714597702,
+          "pred_return_pct": 0.257,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 197,
+          "ticker": "DLR",
+          "pred_return_5d": 0.0025503819342702627,
+          "pred_return_pct": 0.255,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 198,
+          "ticker": "TT",
+          "pred_return_5d": 0.002542715985327959,
+          "pred_return_pct": 0.254,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 199,
+          "ticker": "TROW",
+          "pred_return_5d": 0.002526235766708851,
+          "pred_return_pct": 0.253,
+          "decile": 4,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 200,
+          "ticker": "HUBB",
+          "pred_return_5d": 0.0025158619973808527,
+          "pred_return_pct": 0.252,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 201,
+          "ticker": "OTIS",
+          "pred_return_5d": 0.0024495800025761127,
+          "pred_return_pct": 0.245,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 202,
+          "ticker": "ROK",
+          "pred_return_5d": 0.0024295877665281296,
+          "pred_return_pct": 0.243,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 203,
+          "ticker": "EQIX",
+          "pred_return_5d": 0.0024241635110229254,
+          "pred_return_pct": 0.242,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 204,
+          "ticker": "WFC",
+          "pred_return_5d": 0.002407978055998683,
+          "pred_return_pct": 0.241,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 205,
+          "ticker": "F",
+          "pred_return_5d": 0.002387251006439328,
+          "pred_return_pct": 0.239,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 206,
+          "ticker": "FOXA",
+          "pred_return_5d": 0.0023441144730895758,
+          "pred_return_pct": 0.234,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 207,
+          "ticker": "BX",
+          "pred_return_5d": 0.0023042638786137104,
+          "pred_return_pct": 0.23,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 208,
+          "ticker": "RL",
+          "pred_return_5d": 0.0022762827575206757,
+          "pred_return_pct": 0.228,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 209,
+          "ticker": "PFG",
+          "pred_return_5d": 0.0022621811367571354,
+          "pred_return_pct": 0.226,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 210,
+          "ticker": "RF",
+          "pred_return_5d": 0.002250002697110176,
+          "pred_return_pct": 0.225,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 211,
+          "ticker": "OKE",
+          "pred_return_5d": 0.002235532272607088,
+          "pred_return_pct": 0.224,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 212,
+          "ticker": "GPN",
+          "pred_return_5d": 0.002204486634582281,
+          "pred_return_pct": 0.22,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 213,
+          "ticker": "ABT",
+          "pred_return_5d": 0.0021966143976897,
+          "pred_return_pct": 0.22,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 214,
+          "ticker": "AMCR",
+          "pred_return_5d": 0.0021658798214048147,
+          "pred_return_pct": 0.217,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 215,
+          "ticker": "ODFL",
+          "pred_return_5d": 0.0021483011078089476,
+          "pred_return_pct": 0.215,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 216,
+          "ticker": "MS",
+          "pred_return_5d": 0.002141135511919856,
+          "pred_return_pct": 0.214,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 217,
+          "ticker": "AMZN",
+          "pred_return_5d": 0.002139256801456213,
+          "pred_return_pct": 0.214,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 218,
+          "ticker": "PYPL",
+          "pred_return_5d": 0.002136081689968705,
+          "pred_return_pct": 0.214,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 219,
+          "ticker": "SBAC",
+          "pred_return_5d": 0.002116997027769685,
+          "pred_return_pct": 0.212,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 220,
+          "ticker": "NUE",
+          "pred_return_5d": 0.0021134093403816223,
+          "pred_return_pct": 0.211,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 221,
+          "ticker": "NCLH",
+          "pred_return_5d": 0.0021093152463436127,
+          "pred_return_pct": 0.211,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 222,
+          "ticker": "LUV",
+          "pred_return_5d": 0.00210748054087162,
+          "pred_return_pct": 0.211,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 223,
+          "ticker": "DXCM",
+          "pred_return_5d": 0.0020956401713192463,
+          "pred_return_pct": 0.21,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 224,
+          "ticker": "BBY",
+          "pred_return_5d": 0.0020801913924515247,
+          "pred_return_pct": 0.208,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 225,
+          "ticker": "JPM",
+          "pred_return_5d": 0.0020732686389237642,
+          "pred_return_pct": 0.207,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 226,
+          "ticker": "SYK",
+          "pred_return_5d": 0.0020331526175141335,
+          "pred_return_pct": 0.203,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 227,
+          "ticker": "AMP",
+          "pred_return_5d": 0.00199715793132782,
+          "pred_return_pct": 0.2,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 228,
+          "ticker": "FANG",
+          "pred_return_5d": 0.001982408342882991,
+          "pred_return_pct": 0.198,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 229,
+          "ticker": "BMY",
+          "pred_return_5d": 0.0019744939636439085,
+          "pred_return_pct": 0.197,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 230,
+          "ticker": "COO",
+          "pred_return_5d": 0.0019701041746884584,
+          "pred_return_pct": 0.197,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 231,
+          "ticker": "CFG",
+          "pred_return_5d": 0.0019620980601757765,
+          "pred_return_pct": 0.196,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 232,
+          "ticker": "WST",
+          "pred_return_5d": 0.0019484020303934813,
+          "pred_return_pct": 0.195,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 233,
+          "ticker": "CCL",
+          "pred_return_5d": 0.0019184609409421682,
+          "pred_return_pct": 0.192,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 234,
+          "ticker": "KMI",
+          "pred_return_5d": 0.0018942451570183039,
+          "pred_return_pct": 0.189,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 235,
+          "ticker": "KEY",
+          "pred_return_5d": 0.0018765919376164675,
+          "pred_return_pct": 0.188,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 236,
+          "ticker": "HII",
+          "pred_return_5d": 0.0018562646582722664,
+          "pred_return_pct": 0.186,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 237,
+          "ticker": "DLTR",
+          "pred_return_5d": 0.0018347979057580233,
+          "pred_return_pct": 0.183,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 238,
+          "ticker": "BAX",
+          "pred_return_5d": 0.0018306341953575611,
+          "pred_return_pct": 0.183,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 239,
+          "ticker": "BXP",
+          "pred_return_5d": 0.0018030644860118628,
+          "pred_return_pct": 0.18,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 240,
+          "ticker": "AME",
+          "pred_return_5d": 0.00178659544326365,
+          "pred_return_pct": 0.179,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 241,
+          "ticker": "LVS",
+          "pred_return_5d": 0.001769747119396925,
+          "pred_return_pct": 0.177,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 242,
+          "ticker": "STT",
+          "pred_return_5d": 0.001764027401804924,
+          "pred_return_pct": 0.176,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 243,
+          "ticker": "MNST",
+          "pred_return_5d": 0.0017448724247515202,
+          "pred_return_pct": 0.174,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 244,
+          "ticker": "META",
+          "pred_return_5d": 0.001724951434880495,
+          "pred_return_pct": 0.172,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 245,
+          "ticker": "CTAS",
+          "pred_return_5d": 0.0017091964837163687,
+          "pred_return_pct": 0.171,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 246,
+          "ticker": "JNJ",
+          "pred_return_5d": 0.0016856133006513119,
+          "pred_return_pct": 0.169,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 247,
+          "ticker": "ZTS",
+          "pred_return_5d": 0.001619408605620265,
+          "pred_return_pct": 0.162,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 248,
+          "ticker": "BNY",
+          "pred_return_5d": 0.0016096853651106358,
+          "pred_return_pct": 0.161,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 249,
+          "ticker": "CDW",
+          "pred_return_5d": 0.0016054240986704826,
+          "pred_return_pct": 0.161,
+          "decile": 5,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 250,
+          "ticker": "KMB",
+          "pred_return_5d": 0.001604667166247964,
+          "pred_return_pct": 0.16,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 251,
+          "ticker": "MTD",
+          "pred_return_5d": 0.0016028729733079672,
+          "pred_return_pct": 0.16,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 252,
+          "ticker": "PFE",
+          "pred_return_5d": 0.0015893911477178335,
+          "pred_return_pct": 0.159,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 253,
+          "ticker": "TYL",
+          "pred_return_5d": 0.0015797088854014874,
+          "pred_return_pct": 0.158,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 254,
+          "ticker": "RCL",
+          "pred_return_5d": 0.0015555520076304674,
+          "pred_return_pct": 0.156,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 255,
+          "ticker": "JBHT",
+          "pred_return_5d": 0.0015294370241463184,
+          "pred_return_pct": 0.153,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 256,
+          "ticker": "MCO",
+          "pred_return_5d": 0.0015284400433301926,
+          "pred_return_pct": 0.153,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 257,
+          "ticker": "GRMN",
+          "pred_return_5d": 0.001516516087576747,
+          "pred_return_pct": 0.152,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 258,
+          "ticker": "TRGP",
+          "pred_return_5d": 0.0014849926810711622,
+          "pred_return_pct": 0.148,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 259,
+          "ticker": "DOV",
+          "pred_return_5d": 0.0014664302580058575,
+          "pred_return_pct": 0.147,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 260,
+          "ticker": "AVY",
+          "pred_return_5d": 0.0014563614968210459,
+          "pred_return_pct": 0.146,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 261,
+          "ticker": "FOX",
+          "pred_return_5d": 0.00145634519867599,
+          "pred_return_pct": 0.146,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 262,
+          "ticker": "TDG",
+          "pred_return_5d": 0.0014344360679388046,
+          "pred_return_pct": 0.143,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 263,
+          "ticker": "DG",
+          "pred_return_5d": 0.0014344148803502321,
+          "pred_return_pct": 0.143,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 264,
+          "ticker": "WYNN",
+          "pred_return_5d": 0.0014188641216605902,
+          "pred_return_pct": 0.142,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 265,
+          "ticker": "MDT",
+          "pred_return_5d": 0.0013964835088700056,
+          "pred_return_pct": 0.14,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 266,
+          "ticker": "PRU",
+          "pred_return_5d": 0.0013951591681689024,
+          "pred_return_pct": 0.14,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 267,
+          "ticker": "CCI",
+          "pred_return_5d": 0.0013899811310693622,
+          "pred_return_pct": 0.139,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 268,
+          "ticker": "VRTX",
+          "pred_return_5d": 0.001381594454869628,
+          "pred_return_pct": 0.138,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 269,
+          "ticker": "TMUS",
+          "pred_return_5d": 0.0013385983183979988,
+          "pred_return_pct": 0.134,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 270,
+          "ticker": "WY",
+          "pred_return_5d": 0.001319608185440302,
+          "pred_return_pct": 0.132,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 271,
+          "ticker": "GEN",
+          "pred_return_5d": 0.0013184472918510437,
+          "pred_return_pct": 0.132,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 272,
+          "ticker": "EOG",
+          "pred_return_5d": 0.0013111603911966085,
+          "pred_return_pct": 0.131,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 273,
+          "ticker": "TMO",
+          "pred_return_5d": 0.001302181975916028,
+          "pred_return_pct": 0.13,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 274,
+          "ticker": "IBM",
+          "pred_return_5d": 0.0012803771533071995,
+          "pred_return_pct": 0.128,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 275,
+          "ticker": "FERG",
+          "pred_return_5d": 0.0012537096627056599,
+          "pred_return_pct": 0.125,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 276,
+          "ticker": "RJF",
+          "pred_return_5d": 0.0012516842689365149,
+          "pred_return_pct": 0.125,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 277,
+          "ticker": "ABNB",
+          "pred_return_5d": 0.0012475147377699614,
+          "pred_return_pct": 0.125,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 278,
+          "ticker": "BLK",
+          "pred_return_5d": 0.0011953231878578663,
+          "pred_return_pct": 0.12,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 279,
+          "ticker": "TKO",
+          "pred_return_5d": 0.0011849740985780954,
+          "pred_return_pct": 0.118,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 280,
+          "ticker": "HRL",
+          "pred_return_5d": 0.001159850275143981,
+          "pred_return_pct": 0.116,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 281,
+          "ticker": "GOOG",
+          "pred_return_5d": 0.0011422138195484877,
+          "pred_return_pct": 0.114,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 282,
+          "ticker": "PLD",
+          "pred_return_5d": 0.0011363029479980469,
+          "pred_return_pct": 0.114,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 283,
+          "ticker": "TXT",
+          "pred_return_5d": 0.001127536641433835,
+          "pred_return_pct": 0.113,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 284,
+          "ticker": "J",
+          "pred_return_5d": 0.0011060046963393688,
+          "pred_return_pct": 0.111,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 285,
+          "ticker": "LII",
+          "pred_return_5d": 0.0010971925221383572,
+          "pred_return_pct": 0.11,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 286,
+          "ticker": "SNA",
+          "pred_return_5d": 0.0010905562667176127,
+          "pred_return_pct": 0.109,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 287,
+          "ticker": "MLM",
+          "pred_return_5d": 0.0010807581711560488,
+          "pred_return_pct": 0.108,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 288,
+          "ticker": "CAH",
+          "pred_return_5d": 0.0010760591831058264,
+          "pred_return_pct": 0.108,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 289,
+          "ticker": "VICI",
+          "pred_return_5d": 0.0010723272571340203,
+          "pred_return_pct": 0.107,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 290,
+          "ticker": "ERIE",
+          "pred_return_5d": 0.0010703477310016751,
+          "pred_return_pct": 0.107,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 291,
+          "ticker": "A",
+          "pred_return_5d": 0.001054525375366211,
+          "pred_return_pct": 0.105,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 292,
+          "ticker": "IEX",
+          "pred_return_5d": 0.0010527302511036396,
+          "pred_return_pct": 0.105,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 293,
+          "ticker": "XOM",
+          "pred_return_5d": 0.0010525165125727654,
+          "pred_return_pct": 0.105,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 294,
+          "ticker": "AEP",
+          "pred_return_5d": 0.0010274875676259398,
+          "pred_return_pct": 0.103,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 295,
+          "ticker": "AIG",
+          "pred_return_5d": 0.0010272182989865541,
+          "pred_return_pct": 0.103,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 296,
+          "ticker": "NWSA",
+          "pred_return_5d": 0.0010223162826150656,
+          "pred_return_pct": 0.102,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 297,
+          "ticker": "WAB",
+          "pred_return_5d": 0.0010163236875087023,
+          "pred_return_pct": 0.102,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 298,
+          "ticker": "GOOGL",
+          "pred_return_5d": 0.001004653749987483,
+          "pred_return_pct": 0.1,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 299,
+          "ticker": "ROL",
+          "pred_return_5d": 0.0009946294594556093,
+          "pred_return_pct": 0.099,
+          "decile": 6,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 300,
+          "ticker": "BR",
+          "pred_return_5d": 0.0009910641238093376,
+          "pred_return_pct": 0.099,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 301,
+          "ticker": "MRK",
+          "pred_return_5d": 0.0009901521261781454,
+          "pred_return_pct": 0.099,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 302,
+          "ticker": "EFX",
+          "pred_return_5d": 0.0009799343533813953,
+          "pred_return_pct": 0.098,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 303,
+          "ticker": "BIIB",
+          "pred_return_5d": 0.0009721274254843593,
+          "pred_return_pct": 0.097,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 304,
+          "ticker": "BAC",
+          "pred_return_5d": 0.0009700803784653544,
+          "pred_return_pct": 0.097,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 305,
+          "ticker": "HWM",
+          "pred_return_5d": 0.0009640022763051093,
+          "pred_return_pct": 0.096,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 306,
+          "ticker": "DOC",
+          "pred_return_5d": 0.0009553356794640422,
+          "pred_return_pct": 0.096,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 307,
+          "ticker": "ULTA",
+          "pred_return_5d": 0.0009501731256023049,
+          "pred_return_pct": 0.095,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 308,
+          "ticker": "WAT",
+          "pred_return_5d": 0.0009496089769527316,
+          "pred_return_pct": 0.095,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 309,
+          "ticker": "HLT",
+          "pred_return_5d": 0.000943014572840184,
+          "pred_return_pct": 0.094,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 310,
+          "ticker": "EW",
+          "pred_return_5d": 0.0009241864318028092,
+          "pred_return_pct": 0.092,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 311,
+          "ticker": "SOLV",
+          "pred_return_5d": 0.000917414203286171,
+          "pred_return_pct": 0.092,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 312,
+          "ticker": "ROP",
+          "pred_return_5d": 0.0009161182679235935,
+          "pred_return_pct": 0.092,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 313,
+          "ticker": "MGM",
+          "pred_return_5d": 0.0009083503391593695,
+          "pred_return_pct": 0.091,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 314,
+          "ticker": "IDXX",
+          "pred_return_5d": 0.0009079566225409508,
+          "pred_return_pct": 0.091,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 315,
+          "ticker": "LHX",
+          "pred_return_5d": 0.0009000059217214584,
+          "pred_return_pct": 0.09,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 316,
+          "ticker": "BALL",
+          "pred_return_5d": 0.0008949240436777472,
+          "pred_return_pct": 0.089,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 317,
+          "ticker": "CPRT",
+          "pred_return_5d": 0.0008861061069183052,
+          "pred_return_pct": 0.089,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 318,
+          "ticker": "MKC",
+          "pred_return_5d": 0.0008858437067829072,
+          "pred_return_pct": 0.089,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 319,
+          "ticker": "CPT",
+          "pred_return_5d": 0.0008826906559988856,
+          "pred_return_pct": 0.088,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 320,
+          "ticker": "LLY",
+          "pred_return_5d": 0.0008528872858732939,
+          "pred_return_pct": 0.085,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 321,
+          "ticker": "PEP",
+          "pred_return_5d": 0.000842829467728734,
+          "pred_return_pct": 0.084,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 322,
+          "ticker": "LMT",
+          "pred_return_5d": 0.0008370890864171088,
+          "pred_return_pct": 0.084,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 323,
+          "ticker": "PCAR",
+          "pred_return_5d": 0.0008303500944748521,
+          "pred_return_pct": 0.083,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 324,
+          "ticker": "CBRE",
+          "pred_return_5d": 0.0008293831488117576,
+          "pred_return_pct": 0.083,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 325,
+          "ticker": "RMD",
+          "pred_return_5d": 0.0008239261223934591,
+          "pred_return_pct": 0.082,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 326,
+          "ticker": "PAYX",
+          "pred_return_5d": 0.0008156629046425223,
+          "pred_return_pct": 0.082,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 327,
+          "ticker": "MSCI",
+          "pred_return_5d": 0.0008100582635961473,
+          "pred_return_pct": 0.081,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 328,
+          "ticker": "NTRS",
+          "pred_return_5d": 0.0008055992657318711,
+          "pred_return_pct": 0.081,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 329,
+          "ticker": "VTRS",
+          "pred_return_5d": 0.0008028649026528001,
+          "pred_return_pct": 0.08,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 330,
+          "ticker": "EXC",
+          "pred_return_5d": 0.0007933353772386909,
+          "pred_return_pct": 0.079,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 331,
+          "ticker": "TJX",
+          "pred_return_5d": 0.0007896040333434939,
+          "pred_return_pct": 0.079,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 332,
+          "ticker": "FDX",
+          "pred_return_5d": 0.000782504677772522,
+          "pred_return_pct": 0.078,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 333,
+          "ticker": "MAA",
+          "pred_return_5d": 0.0007790667004883289,
+          "pred_return_pct": 0.078,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 334,
+          "ticker": "FAST",
+          "pred_return_5d": 0.0007658597314730287,
+          "pred_return_pct": 0.077,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 335,
+          "ticker": "STZ",
+          "pred_return_5d": 0.0007352831307798624,
+          "pred_return_pct": 0.074,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 336,
+          "ticker": "AXP",
+          "pred_return_5d": 0.0007266711909323931,
+          "pred_return_pct": 0.073,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 337,
+          "ticker": "SRE",
+          "pred_return_5d": 0.0007197926170192659,
+          "pred_return_pct": 0.072,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 338,
+          "ticker": "CHRW",
+          "pred_return_5d": 0.0007140071247704327,
+          "pred_return_pct": 0.071,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 339,
+          "ticker": "GILD",
+          "pred_return_5d": 0.0007130958838388324,
+          "pred_return_pct": 0.071,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 340,
+          "ticker": "APD",
+          "pred_return_5d": 0.0007100385264493525,
+          "pred_return_pct": 0.071,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 341,
+          "ticker": "STE",
+          "pred_return_5d": 0.0007092822343111038,
+          "pred_return_pct": 0.071,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 342,
+          "ticker": "ACGL",
+          "pred_return_5d": 0.0007049955311231315,
+          "pred_return_pct": 0.07,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 343,
+          "ticker": "NWS",
+          "pred_return_5d": 0.0006913910619914532,
+          "pred_return_pct": 0.069,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 344,
+          "ticker": "KR",
+          "pred_return_5d": 0.0006825439631938934,
+          "pred_return_pct": 0.068,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 345,
+          "ticker": "CLX",
+          "pred_return_5d": 0.0006798211834393442,
+          "pred_return_pct": 0.068,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 346,
+          "ticker": "PNW",
+          "pred_return_5d": 0.0006788404425606132,
+          "pred_return_pct": 0.068,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 347,
+          "ticker": "WMT",
+          "pred_return_5d": 0.0006700187805108726,
+          "pred_return_pct": 0.067,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 348,
+          "ticker": "COR",
+          "pred_return_5d": 0.0006683070096187294,
+          "pred_return_pct": 0.067,
+          "decile": 7,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 349,
+          "ticker": "ZBH",
+          "pred_return_5d": 0.0006669157883152366,
+          "pred_return_pct": 0.067,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 350,
+          "ticker": "NDSN",
+          "pred_return_5d": 0.0006661611841991544,
+          "pred_return_pct": 0.067,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 351,
+          "ticker": "VRSN",
+          "pred_return_5d": 0.0006434579845517874,
+          "pred_return_pct": 0.064,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 352,
+          "ticker": "HST",
+          "pred_return_5d": 0.0006418837001547217,
+          "pred_return_pct": 0.064,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 353,
+          "ticker": "MAS",
+          "pred_return_5d": 0.0006406757165677845,
+          "pred_return_pct": 0.064,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 354,
+          "ticker": "DHR",
+          "pred_return_5d": 0.0006361635751090944,
+          "pred_return_pct": 0.064,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 355,
+          "ticker": "AFL",
+          "pred_return_5d": 0.000635100994259119,
+          "pred_return_pct": 0.064,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 356,
+          "ticker": "MET",
+          "pred_return_5d": 0.0006265295669436455,
+          "pred_return_pct": 0.063,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 357,
+          "ticker": "PKG",
+          "pred_return_5d": 0.0006262249662540853,
+          "pred_return_pct": 0.063,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 358,
+          "ticker": "EVRG",
+          "pred_return_5d": 0.0006221880903467536,
+          "pred_return_pct": 0.062,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 359,
+          "ticker": "VRSK",
+          "pred_return_5d": 0.0006195383612066507,
+          "pred_return_pct": 0.062,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 360,
+          "ticker": "LYV",
+          "pred_return_5d": 0.0006092425901442766,
+          "pred_return_pct": 0.061,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 361,
+          "ticker": "HIG",
+          "pred_return_5d": 0.0006081433384679258,
+          "pred_return_pct": 0.061,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 362,
+          "ticker": "MCK",
+          "pred_return_5d": 0.0006071014213375747,
+          "pred_return_pct": 0.061,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 363,
+          "ticker": "PPG",
+          "pred_return_5d": 0.0005928718601353467,
+          "pred_return_pct": 0.059,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 364,
+          "ticker": "ALLE",
+          "pred_return_5d": 0.0005909661413170397,
+          "pred_return_pct": 0.059,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 365,
+          "ticker": "GWW",
+          "pred_return_5d": 0.000589970382861793,
+          "pred_return_pct": 0.059,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 366,
+          "ticker": "DRI",
+          "pred_return_5d": 0.0005845728446729481,
+          "pred_return_pct": 0.058,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 367,
+          "ticker": "MSI",
+          "pred_return_5d": 0.0005829059518873692,
+          "pred_return_pct": 0.058,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 368,
+          "ticker": "DD",
+          "pred_return_5d": 0.0005720779881812632,
+          "pred_return_pct": 0.057,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 369,
+          "ticker": "GL",
+          "pred_return_5d": 0.000571911281440407,
+          "pred_return_pct": 0.057,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 370,
+          "ticker": "HCA",
+          "pred_return_5d": 0.0005691781989298761,
+          "pred_return_pct": 0.057,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 371,
+          "ticker": "SCHW",
+          "pred_return_5d": 0.0005596483824774623,
+          "pred_return_pct": 0.056,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 372,
+          "ticker": "HAS",
+          "pred_return_5d": 0.0005558941047638655,
+          "pred_return_pct": 0.056,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 373,
+          "ticker": "CSX",
+          "pred_return_5d": 0.0005541663849726319,
+          "pred_return_pct": 0.055,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 374,
+          "ticker": "PGR",
+          "pred_return_5d": 0.0005447959410957992,
+          "pred_return_pct": 0.054,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 375,
+          "ticker": "EG",
+          "pred_return_5d": 0.0005447224248200655,
+          "pred_return_pct": 0.054,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 376,
+          "ticker": "ECL",
+          "pred_return_5d": 0.0005440360982902348,
+          "pred_return_pct": 0.054,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 377,
+          "ticker": "KIM",
+          "pred_return_5d": 0.0005438158987089992,
+          "pred_return_pct": 0.054,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 378,
+          "ticker": "MDLZ",
+          "pred_return_5d": 0.0005372817977331579,
+          "pred_return_pct": 0.054,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 379,
+          "ticker": "CBOE",
+          "pred_return_5d": 0.0005350715946406126,
+          "pred_return_pct": 0.054,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 380,
+          "ticker": "HSIC",
+          "pred_return_5d": 0.000527791038621217,
+          "pred_return_pct": 0.053,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 381,
+          "ticker": "CVX",
+          "pred_return_5d": 0.0005266300868242979,
+          "pred_return_pct": 0.053,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 382,
+          "ticker": "GD",
+          "pred_return_5d": 0.0005237958393990993,
+          "pred_return_pct": 0.052,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 383,
+          "ticker": "GEHC",
+          "pred_return_5d": 0.0005217855796217918,
+          "pred_return_pct": 0.052,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 384,
+          "ticker": "AIZ",
+          "pred_return_5d": 0.0005208274233154953,
+          "pred_return_pct": 0.052,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 385,
+          "ticker": "PCG",
+          "pred_return_5d": 0.0005185375339351594,
+          "pred_return_pct": 0.052,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 386,
+          "ticker": "FTV",
+          "pred_return_5d": 0.0005178289720788598,
+          "pred_return_pct": 0.052,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 387,
+          "ticker": "VLTO",
+          "pred_return_5d": 0.0005175844416953623,
+          "pred_return_pct": 0.052,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 388,
+          "ticker": "CPAY",
+          "pred_return_5d": 0.0005092371138744056,
+          "pred_return_pct": 0.051,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 389,
+          "ticker": "SPGI",
+          "pred_return_5d": 0.0005024315323680639,
+          "pred_return_pct": 0.05,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 390,
+          "ticker": "L",
+          "pred_return_5d": 0.0005020235548727214,
+          "pred_return_pct": 0.05,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 391,
+          "ticker": "AJG",
+          "pred_return_5d": 0.0004959690268151462,
+          "pred_return_pct": 0.05,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 392,
+          "ticker": "AWK",
+          "pred_return_5d": 0.0004937194753438234,
+          "pred_return_pct": 0.049,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 393,
+          "ticker": "WTW",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 394,
+          "ticker": "WRB",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 395,
+          "ticker": "WM",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 396,
+          "ticker": "VMRK",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 397,
+          "ticker": "AON",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 398,
+          "ticker": "XEL",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 8,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 399,
+          "ticker": "AMGN",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 400,
+          "ticker": "AMT",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 401,
+          "ticker": "AEE",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 402,
+          "ticker": "ADP",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 403,
+          "ticker": "MCD",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 404,
+          "ticker": "MAR",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 405,
+          "ticker": "MA",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 406,
+          "ticker": "NI",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 407,
+          "ticker": "NSC",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 408,
+          "ticker": "CMS",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 409,
+          "ticker": "CNP",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 410,
+          "ticker": "LOW",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 411,
+          "ticker": "NEE",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 412,
+          "ticker": "NOC",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 413,
+          "ticker": "VTR",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 414,
+          "ticker": "VZ",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 415,
+          "ticker": "MRSH",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 416,
+          "ticker": "MO",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 417,
+          "ticker": "MMM",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 418,
+          "ticker": "NDAQ",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 419,
+          "ticker": "D",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 420,
+          "ticker": "CMG",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 421,
+          "ticker": "CMCSA",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 422,
+          "ticker": "CL",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 423,
+          "ticker": "CINF",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 424,
+          "ticker": "CME",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 425,
+          "ticker": "LIN",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 426,
+          "ticker": "PG",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 427,
+          "ticker": "LH",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 428,
+          "ticker": "DTE",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 429,
+          "ticker": "DPZ",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 430,
+          "ticker": "DIS",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 431,
+          "ticker": "COST",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 432,
+          "ticker": "ORLY",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 433,
+          "ticker": "O",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 434,
+          "ticker": "OMC",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 435,
+          "ticker": "TRV",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 436,
+          "ticker": "DUK",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 437,
+          "ticker": "IR",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 438,
+          "ticker": "ITW",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 439,
+          "ticker": "EXR",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 440,
+          "ticker": "INVH",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 441,
+          "ticker": "EXPD",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 442,
+          "ticker": "BRO",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 443,
+          "ticker": "RTX",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 444,
+          "ticker": "BRK.B",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 445,
+          "ticker": "SJM",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 446,
+          "ticker": "SHW",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 447,
+          "ticker": "SBUX",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 448,
+          "ticker": "KHC",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 9,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 449,
+          "ticker": "DGX",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 450,
+          "ticker": "RSG",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 451,
+          "ticker": "PPL",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 452,
+          "ticker": "PSA",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 453,
+          "ticker": "REGN",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 454,
+          "ticker": "KO",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 455,
+          "ticker": "PTC",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 456,
+          "ticker": "REG",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 457,
+          "ticker": "EIX",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 458,
+          "ticker": "LNT",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 459,
+          "ticker": "CHD",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 460,
+          "ticker": "PNR",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 461,
+          "ticker": "PEG",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 462,
+          "ticker": "ESS",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 463,
+          "ticker": "ETR",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 464,
+          "ticker": "SO",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 465,
+          "ticker": "CB",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 466,
+          "ticker": "ED",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 467,
+          "ticker": "WEC",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 468,
+          "ticker": "HON",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 469,
+          "ticker": "HD",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 470,
+          "ticker": "FE",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 471,
+          "ticker": "T",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 472,
+          "ticker": "TDY",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 473,
+          "ticker": "TGT",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 474,
+          "ticker": "BDX",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 475,
+          "ticker": "SYY",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 476,
+          "ticker": "SPG",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 477,
+          "ticker": "CASY",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 478,
+          "ticker": "HSY",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 479,
+          "ticker": "ICE",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 480,
+          "ticker": "ES",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 481,
+          "ticker": "TSN",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 482,
+          "ticker": "FRT",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 483,
+          "ticker": "ABBV",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 484,
+          "ticker": "GE",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 485,
+          "ticker": "AOS",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 486,
+          "ticker": "YUM",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 487,
+          "ticker": "XYL",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 488,
+          "ticker": "UPS",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 489,
+          "ticker": "ATO",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 490,
+          "ticker": "UDR",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 491,
+          "ticker": "AAPL",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 492,
+          "ticker": "V",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 493,
+          "ticker": "UNP",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 494,
+          "ticker": "ALL",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 495,
+          "ticker": "WELL",
+          "pred_return_5d": 0.0004910036805085838,
+          "pred_return_pct": 0.049,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 496,
+          "ticker": "FTNT",
+          "pred_return_5d": -0.004565879702568054,
+          "pred_return_pct": -0.457,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 497,
+          "ticker": "AXON",
+          "pred_return_5d": -0.006241734139621258,
+          "pred_return_pct": -0.624,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        },
+        {
+          "rank": 498,
+          "ticker": "IP",
+          "pred_return_5d": -0.006981797982007265,
+          "pred_return_pct": -0.698,
+          "decile": 10,
+          "target_resolution_date": "2026-12-15"
+        }
+      ]
     }
   }
 }
