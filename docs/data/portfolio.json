@@ -1,5 +1,5 @@
 {
-  "as_of_date": "2026-12-16",
+  "as_of_date": "2026-12-17",
   "strategy": "Top Decile Long-Only",
   "holdings_count": 49,
   "holdings": [
@@ -10,64 +10,10 @@
       "sector": "Financials"
     },
     {
-      "ticker": "SNDK",
-      "weight": 0.02041,
-      "name": "Sandisk",
-      "sector": "Information Technology"
-    },
-    {
-      "ticker": "NVDA",
-      "weight": 0.02041,
-      "name": "Nvidia",
-      "sector": "Information Technology"
-    },
-    {
-      "ticker": "SMCI",
-      "weight": 0.02041,
-      "name": "Supermicro",
-      "sector": "Information Technology"
-    },
-    {
-      "ticker": "DELL",
-      "weight": 0.02041,
-      "name": "Dell Technologies",
-      "sector": "Information Technology"
-    },
-    {
-      "ticker": "CTVA",
-      "weight": 0.02041,
-      "name": "Corteva",
-      "sector": "Materials"
-    },
-    {
-      "ticker": "FSLR",
-      "weight": 0.02041,
-      "name": "First Solar",
-      "sector": "Information Technology"
-    },
-    {
-      "ticker": "LRCX",
-      "weight": 0.02041,
-      "name": "Lam Research",
-      "sector": "Information Technology"
-    },
-    {
       "ticker": "CRM",
       "weight": 0.02041,
       "name": "Salesforce",
       "sector": "Information Technology"
-    },
-    {
-      "ticker": "NOW",
-      "weight": 0.02041,
-      "name": "ServiceNow",
-      "sector": "Information Technology"
-    },
-    {
-      "ticker": "HOOD",
-      "weight": 0.02041,
-      "name": "Robinhood Markets",
-      "sector": "Financials"
     },
     {
       "ticker": "FICO",
@@ -76,22 +22,28 @@
       "sector": "Information Technology"
     },
     {
-      "ticker": "FCX",
-      "weight": 0.02041,
-      "name": "Freeport-McMoRan",
-      "sector": "Materials"
-    },
-    {
-      "ticker": "MRNA",
-      "weight": 0.02041,
-      "name": "Moderna",
-      "sector": "Health Care"
-    },
-    {
       "ticker": "LYB",
       "weight": 0.02041,
       "name": "LyondellBasell",
       "sector": "Materials"
+    },
+    {
+      "ticker": "CTVA",
+      "weight": 0.02041,
+      "name": "Corteva",
+      "sector": "Materials"
+    },
+    {
+      "ticker": "BLDR",
+      "weight": 0.02041,
+      "name": "Builders FirstSource",
+      "sector": "Industrials"
+    },
+    {
+      "ticker": "NOW",
+      "weight": 0.02041,
+      "name": "ServiceNow",
+      "sector": "Information Technology"
     },
     {
       "ticker": "IP",
@@ -106,93 +58,33 @@
       "sector": "Information Technology"
     },
     {
-      "ticker": "HPE",
+      "ticker": "MRNA",
       "weight": 0.02041,
-      "name": "Hewlett Packard Enterprise",
+      "name": "Moderna",
+      "sector": "Health Care"
+    },
+    {
+      "ticker": "HOOD",
+      "weight": 0.02041,
+      "name": "Robinhood Markets",
+      "sector": "Financials"
+    },
+    {
+      "ticker": "SNDK",
+      "weight": 0.02041,
+      "name": "Sandisk",
       "sector": "Information Technology"
     },
     {
-      "ticker": "MPWR",
+      "ticker": "FSLR",
       "weight": 0.02041,
-      "name": "Monolithic Power Systems",
+      "name": "First Solar",
       "sector": "Information Technology"
     },
     {
-      "ticker": "MPC",
+      "ticker": "MOS",
       "weight": 0.02041,
-      "name": "Marathon Petroleum",
-      "sector": "Energy"
-    },
-    {
-      "ticker": "BLDR",
-      "weight": 0.02041,
-      "name": "Builders FirstSource",
-      "sector": "Industrials"
-    },
-    {
-      "ticker": "SW",
-      "weight": 0.02041,
-      "name": "Smurfit Westrock",
-      "sector": "Materials"
-    },
-    {
-      "ticker": "DOW",
-      "weight": 0.02041,
-      "name": "Dow Inc.",
-      "sector": "Materials"
-    },
-    {
-      "ticker": "COHR",
-      "weight": 0.02041,
-      "name": "Coherent Corp.",
-      "sector": "Information Technology"
-    },
-    {
-      "ticker": "GLW",
-      "weight": 0.02041,
-      "name": "Corning Inc.",
-      "sector": "Information Technology"
-    },
-    {
-      "ticker": "TER",
-      "weight": 0.02041,
-      "name": "Teradyne",
-      "sector": "Information Technology"
-    },
-    {
-      "ticker": "Q",
-      "weight": 0.02041,
-      "name": "Qnity Electronics",
-      "sector": "Information Technology"
-    },
-    {
-      "ticker": "DE",
-      "weight": 0.02041,
-      "name": "Deere & Company",
-      "sector": "Industrials"
-    },
-    {
-      "ticker": "TXN",
-      "weight": 0.02041,
-      "name": "Texas Instruments",
-      "sector": "Information Technology"
-    },
-    {
-      "ticker": "INTC",
-      "weight": 0.02041,
-      "name": "Intel",
-      "sector": "Information Technology"
-    },
-    {
-      "ticker": "UAL",
-      "weight": 0.02041,
-      "name": "United Airlines Holdings",
-      "sector": "Industrials"
-    },
-    {
-      "ticker": "ALB",
-      "weight": 0.02041,
-      "name": "Albemarle Corporation",
+      "name": "Mosaic Company (The)",
       "sector": "Materials"
     },
     {
@@ -202,52 +94,28 @@
       "sector": "Health Care"
     },
     {
-      "ticker": "CRWD",
+      "ticker": "DOW",
       "weight": 0.02041,
-      "name": "CrowdStrike",
-      "sector": "Information Technology"
-    },
-    {
-      "ticker": "IT",
-      "weight": 0.02041,
-      "name": "Gartner",
-      "sector": "Information Technology"
-    },
-    {
-      "ticker": "DASH",
-      "weight": 0.02041,
-      "name": "DoorDash",
-      "sector": "Consumer Discretionary"
-    },
-    {
-      "ticker": "NEM",
-      "weight": 0.02041,
-      "name": "Newmont",
+      "name": "Dow Inc.",
       "sector": "Materials"
     },
     {
-      "ticker": "KLAC",
+      "ticker": "DE",
       "weight": 0.02041,
-      "name": "KLA Corporation",
-      "sector": "Information Technology"
-    },
-    {
-      "ticker": "AMD",
-      "weight": 0.02041,
-      "name": "Advanced Micro Devices",
-      "sector": "Information Technology"
-    },
-    {
-      "ticker": "VRT",
-      "weight": 0.02041,
-      "name": "Vertiv",
+      "name": "Deere & Company",
       "sector": "Industrials"
     },
     {
-      "ticker": "EXPE",
+      "ticker": "CFG",
       "weight": 0.02041,
-      "name": "Expedia Group",
-      "sector": "Consumer Discretionary"
+      "name": "Citizens Financial Group",
+      "sector": "Financials"
+    },
+    {
+      "ticker": "ACN",
+      "weight": 0.02041,
+      "name": "Accenture",
+      "sector": "Information Technology"
     },
     {
       "ticker": "INTU",
@@ -256,183 +124,320 @@
       "sector": "Information Technology"
     },
     {
-      "ticker": "ECHO",
+      "ticker": "SMCI",
       "weight": 0.02041,
-      "name": "EchoStar",
-      "sector": "Communication Services"
-    },
-    {
-      "ticker": "AMAT",
-      "weight": 0.02041,
-      "name": "Applied Materials",
+      "name": "Supermicro",
       "sector": "Information Technology"
     },
     {
-      "ticker": "ON",
+      "ticker": "UAL",
       "weight": 0.02041,
-      "name": "ON Semiconductor",
-      "sector": "Information Technology"
-    },
-    {
-      "ticker": "PWR",
-      "weight": 0.02041,
-      "name": "Quanta Services",
+      "name": "United Airlines Holdings",
       "sector": "Industrials"
     },
     {
-      "ticker": "ADI",
+      "ticker": "WDAY",
       "weight": 0.02041,
-      "name": "Analog Devices",
+      "name": "Workday, Inc.",
       "sector": "Information Technology"
     },
     {
-      "ticker": "AXON",
+      "ticker": "MPC",
       "weight": 0.02041,
-      "name": "Axon Enterprise",
+      "name": "Marathon Petroleum",
+      "sector": "Energy"
+    },
+    {
+      "ticker": "SW",
+      "weight": 0.02041,
+      "name": "Smurfit Westrock",
+      "sector": "Materials"
+    },
+    {
+      "ticker": "GEN",
+      "weight": 0.02041,
+      "name": "Gen Digital",
+      "sector": "Information Technology"
+    },
+    {
+      "ticker": "ELV",
+      "weight": 0.02041,
+      "name": "Elevance Health",
+      "sector": "Health Care"
+    },
+    {
+      "ticker": "IT",
+      "weight": 0.02041,
+      "name": "Gartner",
+      "sector": "Information Technology"
+    },
+    {
+      "ticker": "FCX",
+      "weight": 0.02041,
+      "name": "Freeport-McMoRan",
+      "sector": "Materials"
+    },
+    {
+      "ticker": "BF.B",
+      "weight": 0.02041,
+      "name": "Brown\u2013Forman",
+      "sector": "Consumer Staples"
+    },
+    {
+      "ticker": "NEM",
+      "weight": 0.02041,
+      "name": "Newmont",
+      "sector": "Materials"
+    },
+    {
+      "ticker": "STLD",
+      "weight": 0.02041,
+      "name": "Steel Dynamics",
+      "sector": "Materials"
+    },
+    {
+      "ticker": "LRCX",
+      "weight": 0.02041,
+      "name": "Lam Research",
+      "sector": "Information Technology"
+    },
+    {
+      "ticker": "FDXF",
+      "weight": 0.02041,
+      "name": "FedEx Freight",
       "sector": "Industrials"
+    },
+    {
+      "ticker": "HPE",
+      "weight": 0.02041,
+      "name": "Hewlett Packard Enterprise",
+      "sector": "Information Technology"
+    },
+    {
+      "ticker": "XYZ",
+      "weight": 0.02041,
+      "name": "Block, Inc.",
+      "sector": "Financials"
+    },
+    {
+      "ticker": "SYF",
+      "weight": 0.02041,
+      "name": "Synchrony Financial",
+      "sector": "Financials"
     },
     {
       "ticker": "ADSK",
       "weight": 0.02041,
       "name": "Autodesk",
       "sector": "Information Technology"
+    },
+    {
+      "ticker": "GDDY",
+      "weight": 0.02041,
+      "name": "GoDaddy",
+      "sector": "Information Technology"
+    },
+    {
+      "ticker": "VEEV",
+      "weight": 0.02041,
+      "name": "Veeva Systems",
+      "sector": "Health Care"
+    },
+    {
+      "ticker": "INTC",
+      "weight": 0.02041,
+      "name": "Intel",
+      "sector": "Information Technology"
+    },
+    {
+      "ticker": "CTSH",
+      "weight": 0.02041,
+      "name": "Cognizant",
+      "sector": "Information Technology"
+    },
+    {
+      "ticker": "CI",
+      "weight": 0.02041,
+      "name": "Cigna",
+      "sector": "Health Care"
+    },
+    {
+      "ticker": "ECHO",
+      "weight": 0.02041,
+      "name": "EchoStar",
+      "sector": "Communication Services"
+    },
+    {
+      "ticker": "DASH",
+      "weight": 0.02041,
+      "name": "DoorDash",
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "ticker": "VRT",
+      "weight": 0.02041,
+      "name": "Vertiv",
+      "sector": "Industrials"
+    },
+    {
+      "ticker": "NVR",
+      "weight": 0.02041,
+      "name": "NVR, Inc.",
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "ticker": "CVNA",
+      "weight": 0.02041,
+      "name": "Carvana",
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "ticker": "EXPE",
+      "weight": 0.02041,
+      "name": "Expedia Group",
+      "sector": "Consumer Discretionary"
     }
   ],
   "long_short_top": [
     "COIN",
-    "SNDK",
-    "NVDA",
-    "SMCI",
-    "DELL",
-    "CTVA",
-    "FSLR",
-    "LRCX",
     "CRM",
-    "NOW",
-    "HOOD",
     "FICO",
-    "FCX",
-    "MRNA",
     "LYB",
+    "CTVA",
+    "BLDR",
+    "NOW",
     "IP",
     "SWKS",
-    "HPE",
-    "MPWR",
-    "MPC",
-    "BLDR",
-    "SW",
-    "DOW",
-    "COHR",
-    "GLW",
-    "TER",
-    "Q",
-    "DE",
-    "TXN",
-    "INTC",
-    "UAL",
-    "ALB",
+    "MRNA",
+    "HOOD",
+    "SNDK",
+    "FSLR",
+    "MOS",
     "CNC",
-    "CRWD",
-    "IT",
-    "DASH",
-    "NEM",
-    "KLAC",
-    "AMD",
-    "VRT",
-    "EXPE",
+    "DOW",
+    "DE",
+    "CFG",
+    "ACN",
     "INTU",
+    "SMCI",
+    "UAL",
+    "WDAY",
+    "MPC",
+    "SW",
+    "GEN",
+    "ELV",
+    "IT",
+    "FCX",
+    "BF.B",
+    "NEM",
+    "STLD",
+    "LRCX",
+    "FDXF",
+    "HPE",
+    "XYZ",
+    "SYF",
+    "ADSK",
+    "GDDY",
+    "VEEV",
+    "INTC",
+    "CTSH",
+    "CI",
     "ECHO",
-    "AMAT",
-    "ON",
-    "PWR",
-    "ADI",
-    "AXON",
-    "ADSK"
+    "DASH",
+    "VRT",
+    "NVR",
+    "CVNA",
+    "EXPE"
   ],
   "long_short_bottom": [
     "AEE",
-    "NDAQ",
-    "CMCSA",
-    "AEP",
-    "FRT",
-    "PLD",
-    "YUM",
-    "BSX",
-    "BDX",
-    "CASY",
-    "XEL",
-    "DPZ",
-    "PEG",
-    "SNA",
-    "REG",
-    "RMD",
     "PEP",
+    "DELL",
+    "AMGN",
     "AMT",
-    "VRSN",
-    "VZ",
-    "MCD",
-    "PG",
-    "PCG",
-    "PTC",
-    "DGX",
-    "T",
-    "UDR",
-    "TJX",
-    "TSN",
-    "WTW",
     "VMRK",
-    "O",
-    "WAT",
-    "EW",
-    "ESS",
-    "MDT",
+    "AME",
+    "TJX",
+    "UDR",
+    "NDAQ",
+    "MCD",
+    "PCG",
+    "PEG",
+    "BR",
     "WELL",
-    "LYV",
-    "LH",
-    "REGN",
+    "BSX",
+    "TSN",
+    "VZ",
+    "WAT",
+    "XEL",
+    "AEP",
+    "PTC",
+    "ICE",
+    "IBM",
     "INVH",
-    "SPG",
-    "MU",
-    "RF",
-    "CIEN",
+    "BDX",
+    "CMS",
+    "CPAY",
+    "O",
+    "PG",
+    "DTE",
+    "LH",
+    "DGX",
+    "RTX",
+    "LEN",
+    "GEV",
     "TFC",
+    "TER",
+    "AMD",
+    "ORCL",
+    "DDOG",
+    "STX",
+    "MRVL",
+    "COHR",
+    "MU",
+    "WDC",
+    "CIEN",
     "LITE",
-    "JKHY",
     "FLEX"
   ],
   "sector_composition": [
     {
       "sector": "Information Technology",
-      "count": 27,
-      "weight_pct": 55.1
+      "count": 18,
+      "weight_pct": 36.7
     },
     {
       "sector": "Materials",
-      "count": 8,
-      "weight_pct": 16.3
-    },
-    {
-      "sector": "Industrials",
-      "count": 6,
-      "weight_pct": 12.2
+      "count": 9,
+      "weight_pct": 18.4
     },
     {
       "sector": "Financials",
-      "count": 2,
-      "weight_pct": 4.1
+      "count": 5,
+      "weight_pct": 10.2
+    },
+    {
+      "sector": "Industrials",
+      "count": 5,
+      "weight_pct": 10.2
     },
     {
       "sector": "Health Care",
-      "count": 2,
-      "weight_pct": 4.1
+      "count": 5,
+      "weight_pct": 10.2
     },
     {
       "sector": "Consumer Discretionary",
-      "count": 2,
-      "weight_pct": 4.1
+      "count": 4,
+      "weight_pct": 8.2
     },
     {
       "sector": "Energy",
+      "count": 1,
+      "weight_pct": 2.0
+    },
+    {
+      "sector": "Consumer Staples",
       "count": 1,
       "weight_pct": 2.0
     },
