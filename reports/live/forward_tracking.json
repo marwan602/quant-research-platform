@@ -1,19 +1,19 @@
 {
   "deployment_date": "2026-09-10",
-  "days_tracked": 66,
+  "days_tracked": 67,
   "status": "active",
   "signal_metrics": {
-    "mean_rank_ic": -0.0203,
-    "mean_directional_accuracy": 0.5034,
-    "total_forecasts": 32952,
-    "resolved_forecasts": 30960,
+    "mean_rank_ic": -0.0131,
+    "mean_directional_accuracy": 0.5039,
+    "total_forecasts": 33450,
+    "resolved_forecasts": 31458,
     "pending_forecasts": 1992
   },
   "portfolio_metrics": {
-    "model_cumulative_return_pct": -12.19,
-    "benchmark_cumulative_return_pct": -0.94,
-    "net_alpha_pct": -11.25,
-    "realized_sharpe": -0.87,
+    "model_cumulative_return_pct": -2.88,
+    "benchmark_cumulative_return_pct": 0.6,
+    "net_alpha_pct": -3.49,
+    "realized_sharpe": 0.02,
     "max_drawdown_pct": 19.51
   },
   "equity_curve": [
@@ -128,6 +128,14 @@
       "model_return_pct": -12.19,
       "benchmark_return_pct": -0.94,
       "excess_alpha_pct": -11.25
+    },
+    {
+      "date": "2026-12-11",
+      "model_nav": 0.9712,
+      "benchmark_nav": 1.006,
+      "model_return_pct": -2.88,
+      "benchmark_return_pct": 0.6,
+      "excess_alpha_pct": -3.49
     }
   ]
 }
