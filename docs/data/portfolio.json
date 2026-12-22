@@ -1,5 +1,5 @@
 {
-  "as_of_date": "2026-12-18",
+  "as_of_date": "2026-12-21",
   "strategy": "Top Decile Long-Only",
   "holdings_count": 49,
   "holdings": [
@@ -10,22 +10,10 @@
       "sector": "Financials"
     },
     {
-      "ticker": "CTVA",
+      "ticker": "SNDK",
       "weight": 0.02041,
-      "name": "Corteva",
-      "sector": "Materials"
-    },
-    {
-      "ticker": "CRM",
-      "weight": 0.02041,
-      "name": "Salesforce",
+      "name": "Sandisk",
       "sector": "Information Technology"
-    },
-    {
-      "ticker": "LYB",
-      "weight": 0.02041,
-      "name": "LyondellBasell",
-      "sector": "Materials"
     },
     {
       "ticker": "FICO",
@@ -34,39 +22,15 @@
       "sector": "Information Technology"
     },
     {
-      "ticker": "IP",
+      "ticker": "CRM",
       "weight": 0.02041,
-      "name": "International Paper",
-      "sector": "Materials"
-    },
-    {
-      "ticker": "BLDR",
-      "weight": 0.02041,
-      "name": "Builders FirstSource",
-      "sector": "Industrials"
-    },
-    {
-      "ticker": "MRNA",
-      "weight": 0.02041,
-      "name": "Moderna",
-      "sector": "Health Care"
-    },
-    {
-      "ticker": "IT",
-      "weight": 0.02041,
-      "name": "Gartner",
+      "name": "Salesforce",
       "sector": "Information Technology"
     },
     {
-      "ticker": "DOW",
+      "ticker": "MU",
       "weight": 0.02041,
-      "name": "Dow Inc.",
-      "sector": "Materials"
-    },
-    {
-      "ticker": "SWKS",
-      "weight": 0.02041,
-      "name": "Skyworks Solutions",
+      "name": "Micron Technology",
       "sector": "Information Technology"
     },
     {
@@ -76,171 +40,39 @@
       "sector": "Information Technology"
     },
     {
-      "ticker": "FSLR",
-      "weight": 0.02041,
-      "name": "First Solar",
-      "sector": "Information Technology"
-    },
-    {
-      "ticker": "HOOD",
-      "weight": 0.02041,
-      "name": "Robinhood Markets",
-      "sector": "Financials"
-    },
-    {
-      "ticker": "SNDK",
-      "weight": 0.02041,
-      "name": "Sandisk",
-      "sector": "Information Technology"
-    },
-    {
-      "ticker": "UAL",
-      "weight": 0.02041,
-      "name": "United Airlines Holdings",
-      "sector": "Industrials"
-    },
-    {
-      "ticker": "DE",
-      "weight": 0.02041,
-      "name": "Deere & Company",
-      "sector": "Industrials"
-    },
-    {
-      "ticker": "PODD",
-      "weight": 0.02041,
-      "name": "Insulet Corporation",
-      "sector": "Health Care"
-    },
-    {
-      "ticker": "CNC",
-      "weight": 0.02041,
-      "name": "Centene Corporation",
-      "sector": "Health Care"
-    },
-    {
-      "ticker": "FDXF",
-      "weight": 0.02041,
-      "name": "FedEx Freight",
-      "sector": "Industrials"
-    },
-    {
-      "ticker": "MOS",
-      "weight": 0.02041,
-      "name": "Mosaic Company (The)",
-      "sector": "Materials"
-    },
-    {
-      "ticker": "FISV",
-      "weight": 0.02041,
-      "name": "Fiserv",
-      "sector": "Financials"
-    },
-    {
-      "ticker": "ELV",
-      "weight": 0.02041,
-      "name": "Elevance Health",
-      "sector": "Health Care"
-    },
-    {
-      "ticker": "SW",
-      "weight": 0.02041,
-      "name": "Smurfit Westrock",
-      "sector": "Materials"
-    },
-    {
-      "ticker": "ACN",
-      "weight": 0.02041,
-      "name": "Accenture",
-      "sector": "Information Technology"
-    },
-    {
-      "ticker": "VRT",
-      "weight": 0.02041,
-      "name": "Vertiv",
-      "sector": "Industrials"
-    },
-    {
-      "ticker": "DASH",
-      "weight": 0.02041,
-      "name": "DoorDash",
-      "sector": "Consumer Discretionary"
-    },
-    {
-      "ticker": "CRWD",
-      "weight": 0.02041,
-      "name": "CrowdStrike",
-      "sector": "Information Technology"
-    },
-    {
-      "ticker": "NKE",
-      "weight": 0.02041,
-      "name": "Nike, Inc.",
-      "sector": "Consumer Discretionary"
-    },
-    {
       "ticker": "LRCX",
       "weight": 0.02041,
       "name": "Lam Research",
       "sector": "Information Technology"
     },
     {
-      "ticker": "GDDY",
+      "ticker": "IP",
       "weight": 0.02041,
-      "name": "GoDaddy",
-      "sector": "Information Technology"
-    },
-    {
-      "ticker": "ALB",
-      "weight": 0.02041,
-      "name": "Albemarle Corporation",
+      "name": "International Paper",
       "sector": "Materials"
     },
     {
-      "ticker": "WDAY",
+      "ticker": "CTVA",
       "weight": 0.02041,
-      "name": "Workday, Inc.",
+      "name": "Corteva",
+      "sector": "Materials"
+    },
+    {
+      "ticker": "BLDR",
+      "weight": 0.02041,
+      "name": "Builders FirstSource",
+      "sector": "Industrials"
+    },
+    {
+      "ticker": "STX",
+      "weight": 0.02041,
+      "name": "Seagate Technology",
       "sector": "Information Technology"
     },
     {
-      "ticker": "INTU",
+      "ticker": "SWKS",
       "weight": 0.02041,
-      "name": "Intuit",
-      "sector": "Information Technology"
-    },
-    {
-      "ticker": "Q",
-      "weight": 0.02041,
-      "name": "Qnity Electronics",
-      "sector": "Information Technology"
-    },
-    {
-      "ticker": "ARE",
-      "weight": 0.02041,
-      "name": "Alexandria Real Estate Equities",
-      "sector": "Real Estate"
-    },
-    {
-      "ticker": "DVA",
-      "weight": 0.02041,
-      "name": "DaVita",
-      "sector": "Health Care"
-    },
-    {
-      "ticker": "VEEV",
-      "weight": 0.02041,
-      "name": "Veeva Systems",
-      "sector": "Health Care"
-    },
-    {
-      "ticker": "NVR",
-      "weight": 0.02041,
-      "name": "NVR, Inc.",
-      "sector": "Consumer Discretionary"
-    },
-    {
-      "ticker": "ADSK",
-      "weight": 0.02041,
-      "name": "Autodesk",
+      "name": "Skyworks Solutions",
       "sector": "Information Technology"
     },
     {
@@ -250,174 +82,332 @@
       "sector": "Information Technology"
     },
     {
-      "ticker": "NEM",
+      "ticker": "DOW",
       "weight": 0.02041,
-      "name": "Newmont",
+      "name": "Dow Inc.",
       "sector": "Materials"
     },
     {
-      "ticker": "FCX",
+      "ticker": "Q",
       "weight": 0.02041,
-      "name": "Freeport-McMoRan",
+      "name": "Qnity Electronics",
+      "sector": "Information Technology"
+    },
+    {
+      "ticker": "LYB",
+      "weight": 0.02041,
+      "name": "LyondellBasell",
       "sector": "Materials"
     },
     {
-      "ticker": "WSM",
+      "ticker": "UAL",
       "weight": 0.02041,
-      "name": "Williams-Sonoma, Inc.",
-      "sector": "Consumer Discretionary"
+      "name": "United Airlines Holdings",
+      "sector": "Industrials"
     },
     {
-      "ticker": "CI",
+      "ticker": "VRT",
       "weight": 0.02041,
-      "name": "Cigna",
+      "name": "Vertiv",
+      "sector": "Industrials"
+    },
+    {
+      "ticker": "ORCL",
+      "weight": 0.02041,
+      "name": "Oracle Corporation",
+      "sector": "Information Technology"
+    },
+    {
+      "ticker": "FSLR",
+      "weight": 0.02041,
+      "name": "First Solar",
+      "sector": "Information Technology"
+    },
+    {
+      "ticker": "WDC",
+      "weight": 0.02041,
+      "name": "Western Digital",
+      "sector": "Information Technology"
+    },
+    {
+      "ticker": "NOW",
+      "weight": 0.02041,
+      "name": "ServiceNow",
+      "sector": "Information Technology"
+    },
+    {
+      "ticker": "ACN",
+      "weight": 0.02041,
+      "name": "Accenture",
+      "sector": "Information Technology"
+    },
+    {
+      "ticker": "HOOD",
+      "weight": 0.02041,
+      "name": "Robinhood Markets",
+      "sector": "Financials"
+    },
+    {
+      "ticker": "MRNA",
+      "weight": 0.02041,
+      "name": "Moderna",
       "sector": "Health Care"
     },
     {
-      "ticker": "LULU",
+      "ticker": "FISV",
       "weight": 0.02041,
-      "name": "Lululemon Athletica",
-      "sector": "Consumer Discretionary"
+      "name": "Fiserv",
+      "sector": "Financials"
     },
     {
-      "ticker": "CSGP",
+      "ticker": "INTC",
       "weight": 0.02041,
-      "name": "CoStar Group",
-      "sector": "Real Estate"
+      "name": "Intel",
+      "sector": "Information Technology"
     },
     {
-      "ticker": "EXPE",
+      "ticker": "AMAT",
       "weight": 0.02041,
-      "name": "Expedia Group",
-      "sector": "Consumer Discretionary"
+      "name": "Applied Materials",
+      "sector": "Information Technology"
+    },
+    {
+      "ticker": "ADSK",
+      "weight": 0.02041,
+      "name": "Autodesk",
+      "sector": "Information Technology"
     },
     {
       "ticker": "CEG",
       "weight": 0.02041,
       "name": "Constellation Energy",
       "sector": "Utilities"
+    },
+    {
+      "ticker": "EBAY",
+      "weight": 0.02041,
+      "name": "eBay Inc.",
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "ticker": "KLAC",
+      "weight": 0.02041,
+      "name": "KLA Corporation",
+      "sector": "Information Technology"
+    },
+    {
+      "ticker": "QCOM",
+      "weight": 0.02041,
+      "name": "Qualcomm",
+      "sector": "Information Technology"
+    },
+    {
+      "ticker": "INTU",
+      "weight": 0.02041,
+      "name": "Intuit",
+      "sector": "Information Technology"
+    },
+    {
+      "ticker": "COHR",
+      "weight": 0.02041,
+      "name": "Coherent Corp.",
+      "sector": "Information Technology"
+    },
+    {
+      "ticker": "MOS",
+      "weight": 0.02041,
+      "name": "Mosaic Company (The)",
+      "sector": "Materials"
+    },
+    {
+      "ticker": "IT",
+      "weight": 0.02041,
+      "name": "Gartner",
+      "sector": "Information Technology"
+    },
+    {
+      "ticker": "FIX",
+      "weight": 0.02041,
+      "name": "Comfort Systems USA",
+      "sector": "Industrials"
+    },
+    {
+      "ticker": "ON",
+      "weight": 0.02041,
+      "name": "ON Semiconductor",
+      "sector": "Information Technology"
+    },
+    {
+      "ticker": "DE",
+      "weight": 0.02041,
+      "name": "Deere & Company",
+      "sector": "Industrials"
+    },
+    {
+      "ticker": "GDDY",
+      "weight": 0.02041,
+      "name": "GoDaddy",
+      "sector": "Information Technology"
+    },
+    {
+      "ticker": "PODD",
+      "weight": 0.02041,
+      "name": "Insulet Corporation",
+      "sector": "Health Care"
+    },
+    {
+      "ticker": "TAP",
+      "weight": 0.02041,
+      "name": "Molson Coors Beverage Company",
+      "sector": "Consumer Staples"
+    },
+    {
+      "ticker": "ARE",
+      "weight": 0.02041,
+      "name": "Alexandria Real Estate Equities",
+      "sector": "Real Estate"
+    },
+    {
+      "ticker": "SW",
+      "weight": 0.02041,
+      "name": "Smurfit Westrock",
+      "sector": "Materials"
+    },
+    {
+      "ticker": "XYZ",
+      "weight": 0.02041,
+      "name": "Block, Inc.",
+      "sector": "Financials"
+    },
+    {
+      "ticker": "NVR",
+      "weight": 0.02041,
+      "name": "NVR, Inc.",
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "ticker": "JBL",
+      "weight": 0.02041,
+      "name": "Jabil",
+      "sector": "Information Technology"
+    },
+    {
+      "ticker": "LULU",
+      "weight": 0.02041,
+      "name": "Lululemon Athletica",
+      "sector": "Consumer Discretionary"
     }
   ],
   "long_short_top": [
     "COIN",
-    "CTVA",
-    "CRM",
-    "LYB",
-    "FICO",
-    "IP",
-    "BLDR",
-    "MRNA",
-    "IT",
-    "DOW",
-    "SWKS",
-    "TER",
-    "FSLR",
-    "HOOD",
     "SNDK",
-    "UAL",
-    "DE",
-    "PODD",
-    "CNC",
-    "FDXF",
-    "MOS",
-    "FISV",
-    "ELV",
-    "SW",
-    "ACN",
-    "VRT",
-    "DASH",
-    "CRWD",
-    "NKE",
+    "FICO",
+    "CRM",
+    "MU",
+    "TER",
     "LRCX",
-    "GDDY",
-    "ALB",
-    "WDAY",
-    "INTU",
-    "Q",
-    "ARE",
-    "DVA",
-    "VEEV",
-    "NVR",
-    "ADSK",
+    "IP",
+    "CTVA",
+    "BLDR",
+    "STX",
+    "SWKS",
     "GLW",
-    "NEM",
-    "FCX",
-    "WSM",
-    "CI",
-    "LULU",
-    "CSGP",
-    "EXPE",
-    "CEG"
+    "DOW",
+    "Q",
+    "LYB",
+    "UAL",
+    "VRT",
+    "ORCL",
+    "FSLR",
+    "WDC",
+    "NOW",
+    "ACN",
+    "HOOD",
+    "MRNA",
+    "FISV",
+    "INTC",
+    "AMAT",
+    "ADSK",
+    "CEG",
+    "EBAY",
+    "KLAC",
+    "QCOM",
+    "INTU",
+    "COHR",
+    "MOS",
+    "IT",
+    "FIX",
+    "ON",
+    "DE",
+    "GDDY",
+    "PODD",
+    "TAP",
+    "ARE",
+    "SW",
+    "XYZ",
+    "NVR",
+    "JBL",
+    "LULU"
   ],
   "long_short_bottom": [
-    "REGN",
-    "PEG",
-    "ES",
-    "PEP",
-    "CVX",
+    "DD",
+    "MET",
     "DTE",
-    "DUK",
-    "NUE",
-    "NOC",
-    "DOC",
-    "ECL",
-    "O",
     "DIS",
-    "PLD",
-    "PRU",
-    "PPL",
-    "ROK",
-    "GD",
-    "VTR",
-    "WMB",
-    "ETR",
-    "RTX",
-    "CMS",
-    "GOOGL",
-    "GOOG",
-    "CNP",
-    "CMCSA",
-    "CASY",
-    "CME",
-    "HON",
+    "DOC",
+    "EMR",
+    "L",
+    "GE",
+    "FTV",
     "GWW",
-    "COHR",
-    "ORCL",
-    "NTAP",
-    "GEV",
-    "MU",
-    "SMCI",
-    "LEN",
-    "MRVL",
+    "NEE",
+    "HON",
+    "GD",
+    "ICE",
+    "IBM",
+    "IDXX",
+    "REGN",
+    "XOM",
+    "SRE",
+    "SBAC",
+    "WELL",
+    "VTR",
+    "CMCSA",
+    "CME",
+    "REG",
+    "O",
+    "PEP",
+    "PEG",
+    "HSIC",
+    "CHD",
+    "CCI",
+    "CASY",
+    "CMS",
+    "ADP",
+    "FE",
+    "RTX",
+    "RDDT",
+    "AXON",
     "HPE",
+    "MRVL",
+    "AKAM",
     "AMD",
-    "DDOG",
-    "ANET",
     "DELL",
-    "STX",
-    "CIEN",
+    "PANW",
+    "FLEX",
     "LITE",
-    "WDC",
-    "FLEX"
+    "LEN",
+    "SMCI",
+    "ANET"
   ],
   "sector_composition": [
     {
       "sector": "Information Technology",
-      "count": 16,
-      "weight_pct": 32.7
+      "count": 26,
+      "weight_pct": 53.1
     },
     {
       "sector": "Materials",
-      "count": 9,
-      "weight_pct": 18.4
-    },
-    {
-      "sector": "Health Care",
-      "count": 7,
-      "weight_pct": 14.3
-    },
-    {
-      "sector": "Consumer Discretionary",
       "count": 6,
       "weight_pct": 12.2
     },
@@ -428,16 +418,31 @@
     },
     {
       "sector": "Financials",
+      "count": 4,
+      "weight_pct": 8.2
+    },
+    {
+      "sector": "Consumer Discretionary",
       "count": 3,
       "weight_pct": 6.1
     },
     {
-      "sector": "Real Estate",
+      "sector": "Health Care",
       "count": 2,
       "weight_pct": 4.1
     },
     {
       "sector": "Utilities",
+      "count": 1,
+      "weight_pct": 2.0
+    },
+    {
+      "sector": "Consumer Staples",
+      "count": 1,
+      "weight_pct": 2.0
+    },
+    {
+      "sector": "Real Estate",
       "count": 1,
       "weight_pct": 2.0
     }
