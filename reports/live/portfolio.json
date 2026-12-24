@@ -1,5 +1,5 @@
 {
-  "as_of_date": "2026-12-22",
+  "as_of_date": "2026-12-23",
   "strategy": "Top Decile Long-Only",
   "holdings_count": 49,
   "holdings": [
@@ -12,15 +12,7 @@
       "weight": 0.02041
     },
     {
-      "ticker": "STX",
-      "weight": 0.02041
-    },
-    {
       "ticker": "LRCX",
-      "weight": 0.02041
-    },
-    {
-      "ticker": "MU",
       "weight": 0.02041
     },
     {
@@ -28,7 +20,7 @@
       "weight": 0.02041
     },
     {
-      "ticker": "WDC",
+      "ticker": "MU",
       "weight": 0.02041
     },
     {
@@ -36,15 +28,7 @@
       "weight": 0.02041
     },
     {
-      "ticker": "CIEN",
-      "weight": 0.02041
-    },
-    {
-      "ticker": "FLEX",
-      "weight": 0.02041
-    },
-    {
-      "ticker": "SMCI",
+      "ticker": "STX",
       "weight": 0.02041
     },
     {
@@ -52,7 +36,15 @@
       "weight": 0.02041
     },
     {
-      "ticker": "MRVL",
+      "ticker": "FLEX",
+      "weight": 0.02041
+    },
+    {
+      "ticker": "WDC",
+      "weight": 0.02041
+    },
+    {
+      "ticker": "SMCI",
       "weight": 0.02041
     },
     {
@@ -60,7 +52,23 @@
       "weight": 0.02041
     },
     {
+      "ticker": "MRVL",
+      "weight": 0.02041
+    },
+    {
+      "ticker": "SWKS",
+      "weight": 0.02041
+    },
+    {
+      "ticker": "CIEN",
+      "weight": 0.02041
+    },
+    {
       "ticker": "GLW",
+      "weight": 0.02041
+    },
+    {
+      "ticker": "DELL",
       "weight": 0.02041
     },
     {
@@ -72,15 +80,11 @@
       "weight": 0.02041
     },
     {
-      "ticker": "BLDR",
-      "weight": 0.02041
-    },
-    {
       "ticker": "VRT",
       "weight": 0.02041
     },
     {
-      "ticker": "AMAT",
+      "ticker": "BLDR",
       "weight": 0.02041
     },
     {
@@ -88,27 +92,7 @@
       "weight": 0.02041
     },
     {
-      "ticker": "SWKS",
-      "weight": 0.02041
-    },
-    {
-      "ticker": "CRM",
-      "weight": 0.02041
-    },
-    {
       "ticker": "IP",
-      "weight": 0.02041
-    },
-    {
-      "ticker": "FICO",
-      "weight": 0.02041
-    },
-    {
-      "ticker": "DELL",
-      "weight": 0.02041
-    },
-    {
-      "ticker": "LEN",
       "weight": 0.02041
     },
     {
@@ -116,35 +100,19 @@
       "weight": 0.02041
     },
     {
-      "ticker": "FIX",
-      "weight": 0.02041
-    },
-    {
-      "ticker": "CDNS",
-      "weight": 0.02041
-    },
-    {
-      "ticker": "MRNA",
-      "weight": 0.02041
-    },
-    {
       "ticker": "ON",
       "weight": 0.02041
     },
     {
-      "ticker": "COIN",
+      "ticker": "AMAT",
       "weight": 0.02041
     },
     {
-      "ticker": "UAL",
+      "ticker": "FICO",
       "weight": 0.02041
     },
     {
-      "ticker": "NVDA",
-      "weight": 0.02041
-    },
-    {
-      "ticker": "QCOM",
+      "ticker": "CRM",
       "weight": 0.02041
     },
     {
@@ -152,11 +120,27 @@
       "weight": 0.02041
     },
     {
-      "ticker": "SNPS",
+      "ticker": "FSLR",
       "weight": 0.02041
     },
     {
-      "ticker": "FSLR",
+      "ticker": "DOW",
+      "weight": 0.02041
+    },
+    {
+      "ticker": "LEN",
+      "weight": 0.02041
+    },
+    {
+      "ticker": "FIX",
+      "weight": 0.02041
+    },
+    {
+      "ticker": "QCOM",
+      "weight": 0.02041
+    },
+    {
+      "ticker": "COIN",
       "weight": 0.02041
     },
     {
@@ -164,19 +148,35 @@
       "weight": 0.02041
     },
     {
-      "ticker": "PWR",
+      "ticker": "MRNA",
       "weight": 0.02041
     },
     {
-      "ticker": "JBL",
+      "ticker": "HPE",
       "weight": 0.02041
     },
     {
-      "ticker": "CEG",
+      "ticker": "ADI",
       "weight": 0.02041
     },
     {
-      "ticker": "DOW",
+      "ticker": "KEYS",
+      "weight": 0.02041
+    },
+    {
+      "ticker": "NVDA",
+      "weight": 0.02041
+    },
+    {
+      "ticker": "CDNS",
+      "weight": 0.02041
+    },
+    {
+      "ticker": "TXN",
+      "weight": 0.02041
+    },
+    {
+      "ticker": "DDOG",
       "weight": 0.02041
     },
     {
@@ -188,118 +188,118 @@
       "weight": 0.02041
     },
     {
-      "ticker": "PODD",
+      "ticker": "ECHO",
       "weight": 0.02041
     },
     {
-      "ticker": "DDOG",
+      "ticker": "UAL",
       "weight": 0.02041
     },
     {
-      "ticker": "CNC",
+      "ticker": "JBL",
       "weight": 0.02041
     }
   ],
   "long_short_top": [
     "SNDK",
     "COHR",
-    "STX",
     "LRCX",
-    "MU",
     "TER",
-    "WDC",
+    "MU",
     "LITE",
-    "CIEN",
-    "FLEX",
-    "SMCI",
+    "STX",
     "AMD",
-    "MRVL",
+    "FLEX",
+    "WDC",
+    "SMCI",
     "CTVA",
+    "MRVL",
+    "SWKS",
+    "CIEN",
     "GLW",
+    "DELL",
     "Q",
     "MPWR",
-    "BLDR",
     "VRT",
-    "AMAT",
+    "BLDR",
     "KLAC",
-    "SWKS",
-    "CRM",
     "IP",
-    "FICO",
-    "DELL",
-    "LEN",
     "INTC",
-    "FIX",
-    "CDNS",
-    "MRNA",
     "ON",
-    "COIN",
-    "UAL",
-    "NVDA",
-    "QCOM",
+    "AMAT",
+    "FICO",
+    "CRM",
     "ORCL",
-    "SNPS",
     "FSLR",
-    "GEV",
-    "PWR",
-    "JBL",
-    "CEG",
     "DOW",
+    "LEN",
+    "FIX",
+    "QCOM",
+    "COIN",
+    "GEV",
+    "MRNA",
+    "HPE",
+    "ADI",
+    "KEYS",
+    "NVDA",
+    "CDNS",
+    "TXN",
+    "DDOG",
     "HOOD",
     "CRWD",
-    "PODD",
-    "DDOG",
-    "CNC"
+    "ECHO",
+    "UAL",
+    "JBL"
   ],
   "long_short_bottom": [
-    "MAA",
-    "DTE",
-    "SBAC",
-    "ROP",
-    "SBUX",
-    "DIS",
-    "SHW",
-    "DG",
-    "DGX",
-    "EQIX",
-    "DPZ",
-    "DOC",
-    "DUK",
+    "D",
+    "PEG",
+    "L",
     "KIM",
-    "EIX",
-    "JPM",
-    "CB",
-    "BRK.B",
-    "EXR",
-    "FRT",
-    "HCA",
-    "HON",
-    "HST",
-    "HWM",
-    "HIG",
-    "IBM",
-    "ICE",
-    "IEX",
-    "IDXX",
-    "INVH",
-    "VZ",
-    "WELL",
-    "ES",
-    "ADP",
-    "ATO",
-    "AWK",
     "GD",
-    "SNA",
-    "GE",
-    "SOLV",
+    "LNT",
+    "LII",
+    "LYV",
+    "LOW",
+    "EIX",
+    "ES",
+    "ESS",
+    "NOC",
+    "NSC",
+    "NWS",
+    "HSY",
+    "HON",
     "SPG",
-    "ABNB",
-    "SYY",
-    "BR",
-    "FTNT",
-    "ANET",
-    "CHTR",
-    "RDDT",
-    "PAYX"
+    "CL",
+    "CCI",
+    "CB",
+    "CASY",
+    "ICE",
+    "IBM",
+    "HWM",
+    "IDXX",
+    "GOOG",
+    "GE",
+    "GILD",
+    "HD",
+    "GWW",
+    "SBUX",
+    "CME",
+    "AEE",
+    "SNA",
+    "SHW",
+    "CMCSA",
+    "CMS",
+    "CNP",
+    "RTX",
+    "TRV",
+    "XYL",
+    "AEP",
+    "TSN",
+    "UDR",
+    "XEL",
+    "XOM",
+    "YUM",
+    "CHTR"
   ]
 }
