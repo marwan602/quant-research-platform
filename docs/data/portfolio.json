@@ -1,5 +1,5 @@
 {
-  "as_of_date": "2026-12-23",
+  "as_of_date": "2026-12-24",
   "strategy": "Top Decile Long-Only",
   "holdings_count": 49,
   "holdings": [
@@ -10,9 +10,9 @@
       "sector": "Information Technology"
     },
     {
-      "ticker": "COHR",
+      "ticker": "TER",
       "weight": 0.02041,
-      "name": "Coherent Corp.",
+      "name": "Teradyne",
       "sector": "Information Technology"
     },
     {
@@ -22,21 +22,15 @@
       "sector": "Information Technology"
     },
     {
-      "ticker": "TER",
-      "weight": 0.02041,
-      "name": "Teradyne",
-      "sector": "Information Technology"
-    },
-    {
       "ticker": "MU",
       "weight": 0.02041,
       "name": "Micron Technology",
       "sector": "Information Technology"
     },
     {
-      "ticker": "LITE",
+      "ticker": "COHR",
       "weight": 0.02041,
-      "name": "Lumentum",
+      "name": "Coherent Corp.",
       "sector": "Information Technology"
     },
     {
@@ -46,45 +40,9 @@
       "sector": "Information Technology"
     },
     {
-      "ticker": "AMD",
+      "ticker": "LITE",
       "weight": 0.02041,
-      "name": "Advanced Micro Devices",
-      "sector": "Information Technology"
-    },
-    {
-      "ticker": "FLEX",
-      "weight": 0.02041,
-      "name": "Flex Ltd.",
-      "sector": "Information Technology"
-    },
-    {
-      "ticker": "WDC",
-      "weight": 0.02041,
-      "name": "Western Digital",
-      "sector": "Information Technology"
-    },
-    {
-      "ticker": "SMCI",
-      "weight": 0.02041,
-      "name": "Supermicro",
-      "sector": "Information Technology"
-    },
-    {
-      "ticker": "CTVA",
-      "weight": 0.02041,
-      "name": "Corteva",
-      "sector": "Materials"
-    },
-    {
-      "ticker": "MRVL",
-      "weight": 0.02041,
-      "name": "Marvell Technology",
-      "sector": "Information Technology"
-    },
-    {
-      "ticker": "SWKS",
-      "weight": 0.02041,
-      "name": "Skyworks Solutions",
+      "name": "Lumentum",
       "sector": "Information Technology"
     },
     {
@@ -94,15 +52,63 @@
       "sector": "Information Technology"
     },
     {
-      "ticker": "GLW",
+      "ticker": "AMD",
       "weight": 0.02041,
-      "name": "Corning Inc.",
+      "name": "Advanced Micro Devices",
+      "sector": "Information Technology"
+    },
+    {
+      "ticker": "SMCI",
+      "weight": 0.02041,
+      "name": "Supermicro",
+      "sector": "Information Technology"
+    },
+    {
+      "ticker": "WDC",
+      "weight": 0.02041,
+      "name": "Western Digital",
+      "sector": "Information Technology"
+    },
+    {
+      "ticker": "MRVL",
+      "weight": 0.02041,
+      "name": "Marvell Technology",
       "sector": "Information Technology"
     },
     {
       "ticker": "DELL",
       "weight": 0.02041,
       "name": "Dell Technologies",
+      "sector": "Information Technology"
+    },
+    {
+      "ticker": "GLW",
+      "weight": 0.02041,
+      "name": "Corning Inc.",
+      "sector": "Information Technology"
+    },
+    {
+      "ticker": "CTVA",
+      "weight": 0.02041,
+      "name": "Corteva",
+      "sector": "Materials"
+    },
+    {
+      "ticker": "FLEX",
+      "weight": 0.02041,
+      "name": "Flex Ltd.",
+      "sector": "Information Technology"
+    },
+    {
+      "ticker": "INTC",
+      "weight": 0.02041,
+      "name": "Intel",
+      "sector": "Information Technology"
+    },
+    {
+      "ticker": "AMAT",
+      "weight": 0.02041,
+      "name": "Applied Materials",
       "sector": "Information Technology"
     },
     {
@@ -118,33 +124,21 @@
       "sector": "Information Technology"
     },
     {
-      "ticker": "VRT",
-      "weight": 0.02041,
-      "name": "Vertiv",
-      "sector": "Industrials"
-    },
-    {
-      "ticker": "BLDR",
-      "weight": 0.02041,
-      "name": "Builders FirstSource",
-      "sector": "Industrials"
-    },
-    {
       "ticker": "KLAC",
       "weight": 0.02041,
       "name": "KLA Corporation",
       "sector": "Information Technology"
     },
     {
-      "ticker": "IP",
+      "ticker": "VRT",
       "weight": 0.02041,
-      "name": "International Paper",
-      "sector": "Materials"
+      "name": "Vertiv",
+      "sector": "Industrials"
     },
     {
-      "ticker": "INTC",
+      "ticker": "SWKS",
       "weight": 0.02041,
-      "name": "Intel",
+      "name": "Skyworks Solutions",
       "sector": "Information Technology"
     },
     {
@@ -154,21 +148,21 @@
       "sector": "Information Technology"
     },
     {
-      "ticker": "AMAT",
+      "ticker": "FIX",
       "weight": 0.02041,
-      "name": "Applied Materials",
-      "sector": "Information Technology"
+      "name": "Comfort Systems USA",
+      "sector": "Industrials"
     },
     {
-      "ticker": "FICO",
+      "ticker": "GEV",
       "weight": 0.02041,
-      "name": "Fair Isaac",
-      "sector": "Information Technology"
+      "name": "GE Vernova",
+      "sector": "Industrials"
     },
     {
-      "ticker": "CRM",
+      "ticker": "FSLR",
       "weight": 0.02041,
-      "name": "Salesforce",
+      "name": "First Solar",
       "sector": "Information Technology"
     },
     {
@@ -178,81 +172,15 @@
       "sector": "Information Technology"
     },
     {
-      "ticker": "FSLR",
-      "weight": 0.02041,
-      "name": "First Solar",
-      "sector": "Information Technology"
-    },
-    {
-      "ticker": "DOW",
-      "weight": 0.02041,
-      "name": "Dow Inc.",
-      "sector": "Materials"
-    },
-    {
-      "ticker": "LEN",
-      "weight": 0.02041,
-      "name": "Lennar",
-      "sector": "Consumer Discretionary"
-    },
-    {
-      "ticker": "FIX",
-      "weight": 0.02041,
-      "name": "Comfort Systems USA",
-      "sector": "Industrials"
-    },
-    {
-      "ticker": "QCOM",
-      "weight": 0.02041,
-      "name": "Qualcomm",
-      "sector": "Information Technology"
-    },
-    {
-      "ticker": "COIN",
-      "weight": 0.02041,
-      "name": "Coinbase",
-      "sector": "Financials"
-    },
-    {
-      "ticker": "GEV",
-      "weight": 0.02041,
-      "name": "GE Vernova",
-      "sector": "Industrials"
-    },
-    {
-      "ticker": "MRNA",
-      "weight": 0.02041,
-      "name": "Moderna",
-      "sector": "Health Care"
-    },
-    {
-      "ticker": "HPE",
-      "weight": 0.02041,
-      "name": "Hewlett Packard Enterprise",
-      "sector": "Information Technology"
-    },
-    {
       "ticker": "ADI",
       "weight": 0.02041,
       "name": "Analog Devices",
       "sector": "Information Technology"
     },
     {
-      "ticker": "KEYS",
+      "ticker": "QCOM",
       "weight": 0.02041,
-      "name": "Keysight Technologies",
-      "sector": "Information Technology"
-    },
-    {
-      "ticker": "NVDA",
-      "weight": 0.02041,
-      "name": "Nvidia",
-      "sector": "Information Technology"
-    },
-    {
-      "ticker": "CDNS",
-      "weight": 0.02041,
-      "name": "Cadence Design Systems",
+      "name": "Qualcomm",
       "sector": "Information Technology"
     },
     {
@@ -262,10 +190,64 @@
       "sector": "Information Technology"
     },
     {
+      "ticker": "KEYS",
+      "weight": 0.02041,
+      "name": "Keysight Technologies",
+      "sector": "Information Technology"
+    },
+    {
+      "ticker": "HPE",
+      "weight": 0.02041,
+      "name": "Hewlett Packard Enterprise",
+      "sector": "Information Technology"
+    },
+    {
       "ticker": "DDOG",
       "weight": 0.02041,
       "name": "Datadog",
       "sector": "Information Technology"
+    },
+    {
+      "ticker": "MRNA",
+      "weight": 0.02041,
+      "name": "Moderna",
+      "sector": "Health Care"
+    },
+    {
+      "ticker": "NVDA",
+      "weight": 0.02041,
+      "name": "Nvidia",
+      "sector": "Information Technology"
+    },
+    {
+      "ticker": "CRM",
+      "weight": 0.02041,
+      "name": "Salesforce",
+      "sector": "Information Technology"
+    },
+    {
+      "ticker": "COIN",
+      "weight": 0.02041,
+      "name": "Coinbase",
+      "sector": "Financials"
+    },
+    {
+      "ticker": "DOW",
+      "weight": 0.02041,
+      "name": "Dow Inc.",
+      "sector": "Materials"
+    },
+    {
+      "ticker": "PWR",
+      "weight": 0.02041,
+      "name": "Quanta Services",
+      "sector": "Industrials"
+    },
+    {
+      "ticker": "CEG",
+      "weight": 0.02041,
+      "name": "Constellation Energy",
+      "sector": "Utilities"
     },
     {
       "ticker": "HOOD",
@@ -280,10 +262,22 @@
       "sector": "Information Technology"
     },
     {
+      "ticker": "IP",
+      "weight": 0.02041,
+      "name": "International Paper",
+      "sector": "Materials"
+    },
+    {
       "ticker": "ECHO",
       "weight": 0.02041,
       "name": "EchoStar",
       "sector": "Communication Services"
+    },
+    {
+      "ticker": "CDNS",
+      "weight": 0.02041,
+      "name": "Cadence Design Systems",
+      "sector": "Information Technology"
     },
     {
       "ticker": "UAL",
@@ -292,119 +286,125 @@
       "sector": "Industrials"
     },
     {
-      "ticker": "JBL",
+      "ticker": "ALB",
       "weight": 0.02041,
-      "name": "Jabil",
+      "name": "Albemarle Corporation",
+      "sector": "Materials"
+    },
+    {
+      "ticker": "FICO",
+      "weight": 0.02041,
+      "name": "Fair Isaac",
       "sector": "Information Technology"
     }
   ],
   "long_short_top": [
     "SNDK",
-    "COHR",
-    "LRCX",
     "TER",
+    "LRCX",
     "MU",
-    "LITE",
+    "COHR",
     "STX",
-    "AMD",
-    "FLEX",
-    "WDC",
-    "SMCI",
-    "CTVA",
-    "MRVL",
-    "SWKS",
+    "LITE",
     "CIEN",
-    "GLW",
+    "AMD",
+    "SMCI",
+    "WDC",
+    "MRVL",
     "DELL",
+    "GLW",
+    "CTVA",
+    "FLEX",
+    "INTC",
+    "AMAT",
     "Q",
     "MPWR",
-    "VRT",
-    "BLDR",
     "KLAC",
-    "IP",
-    "INTC",
+    "VRT",
+    "SWKS",
     "ON",
-    "AMAT",
-    "FICO",
-    "CRM",
-    "ORCL",
-    "FSLR",
-    "DOW",
-    "LEN",
     "FIX",
-    "QCOM",
-    "COIN",
     "GEV",
-    "MRNA",
-    "HPE",
+    "FSLR",
+    "ORCL",
     "ADI",
-    "KEYS",
-    "NVDA",
-    "CDNS",
+    "QCOM",
     "TXN",
+    "KEYS",
+    "HPE",
     "DDOG",
+    "MRNA",
+    "NVDA",
+    "CRM",
+    "COIN",
+    "DOW",
+    "PWR",
+    "CEG",
     "HOOD",
     "CRWD",
+    "IP",
     "ECHO",
+    "CDNS",
     "UAL",
-    "JBL"
+    "ALB",
+    "FICO"
   ],
   "long_short_bottom": [
-    "D",
     "PEG",
-    "L",
-    "KIM",
-    "GD",
-    "LNT",
-    "LII",
-    "LYV",
-    "LOW",
-    "EIX",
-    "ES",
-    "ESS",
-    "NOC",
-    "NSC",
+    "TJX",
+    "TDY",
+    "ABBV",
+    "YUM",
+    "TSN",
+    "COR",
+    "O",
+    "REGN",
     "NWS",
-    "HSY",
-    "HON",
-    "SPG",
-    "CL",
-    "CCI",
-    "CB",
-    "CASY",
-    "ICE",
-    "IBM",
-    "HWM",
-    "IDXX",
-    "GOOG",
-    "GE",
-    "GILD",
-    "HD",
-    "GWW",
+    "NSC",
+    "NOC",
+    "NWSA",
+    "NEE",
+    "MSCI",
+    "MSI",
+    "NDAQ",
+    "LYV",
+    "LMT",
+    "LH",
+    "LHX",
+    "L",
     "SBUX",
-    "CME",
-    "AEE",
     "SNA",
-    "SHW",
+    "KIM",
+    "DGX",
+    "D",
+    "CSX",
+    "RTX",
+    "PTC",
+    "GD",
+    "MA",
+    "EXR",
+    "GILD",
+    "GE",
+    "INVH",
+    "ICE",
+    "HWM",
+    "SPG",
+    "HON",
+    "HCA",
+    "SYY",
+    "SPGI",
+    "CASY",
+    "CCI",
+    "CME",
     "CMCSA",
     "CMS",
-    "CNP",
-    "RTX",
-    "TRV",
-    "XYL",
-    "AEP",
-    "TSN",
-    "UDR",
-    "XEL",
-    "XOM",
-    "YUM",
-    "CHTR"
+    "BALL"
   ],
   "sector_composition": [
     {
       "sector": "Information Technology",
-      "count": 36,
-      "weight_pct": 73.5
+      "count": 35,
+      "weight_pct": 71.4
     },
     {
       "sector": "Industrials",
@@ -413,8 +413,8 @@
     },
     {
       "sector": "Materials",
-      "count": 3,
-      "weight_pct": 6.1
+      "count": 4,
+      "weight_pct": 8.2
     },
     {
       "sector": "Financials",
@@ -422,12 +422,12 @@
       "weight_pct": 4.1
     },
     {
-      "sector": "Consumer Discretionary",
+      "sector": "Health Care",
       "count": 1,
       "weight_pct": 2.0
     },
     {
-      "sector": "Health Care",
+      "sector": "Utilities",
       "count": 1,
       "weight_pct": 2.0
     },
